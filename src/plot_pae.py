@@ -15,6 +15,25 @@ plt.imshow(
     aspect="equal"
 )
 
+#Fiedler-derived boundary
+boundary = 406
+
+plt.axvline(
+    boundary,
+    linestyle="--",
+    linewidth=1.5,
+    label=f"Fiedler boundary: {boundary}"
+)
+
+plt.axhline(
+    boundary,
+    linestyle="--",
+    linewidth=1.5
+)
+
+plt.legend()
+#
+
 plt.colorbar(label="PAE (Å)")
 
 plt.xlabel("Residue j")
