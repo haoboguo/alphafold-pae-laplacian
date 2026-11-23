@@ -1,15 +1,18 @@
 # ACP–FabZ manuscript workflow
 
-This directory will contain the cleaned notebooks for the first ACP–FabZ manuscript.
+This directory contains the cleaned analysis path for the first ACP–FabZ manuscript.
 
-Planned order:
+1. `01_stoichiometry_1to6.ipynb` — stoichiometric spectral staircase
+2. `02_homodimer_controls.ipynb` — combined ACP/FabZ homodimer controls across all five AF3 models
+3. `03_four_operator_6x6_allmodels.ipynb` — M0–M3 comparison for the 6:6 system
+4. `04_chain_subspace_analysis.ipynb` — chain/residue participation and low-subspace organization
+5. `05_h2_interface_analysis.ipynb` — H2 structural-interface support
+6. `06_asymmetric_2to1_3to1.ipynb` — asymmetric occupancy/attachment controls
+7. `07_summary_figures.ipynb` — reserved for manuscript-only figure assembly
 
-1. stoichiometry 1:1–6:6
-2. homodimer controls
-3. four-operator comparison for 6:6 across all five AF3 models
-4. chain/subspace analysis
-5. H2/interface analysis
-6. asymmetric 2:1 and 3:1 complexes
-7. manuscript summary figures
+Shared code belongs in `src/`; manuscript notebooks should avoid re-defining common PAE operators, AF3 ZIP parsing, spectral decomposition, or snapshot helpers.
 
-The cleaned notebooks should reuse common functions from `src/` and should write standardized outputs to `results/`.
+Existing exploratory notebooks are retained under `archive/` or on `main` for provenance.
+
+The organized V2 control snapshots are under:
+`results/manuscript_controls/v2_snapshots/`.
