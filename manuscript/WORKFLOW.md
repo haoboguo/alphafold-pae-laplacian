@@ -26,6 +26,12 @@ counterparts have been validated.
    - analyzes AF3 expected-contact probabilities;
    - tests H2 interface enrichment and cross-model recurrence.
 
+5. `manuscript/07_constraint_entropy_6x6.ipynb`
+   - defines Shannon entropy on row-normalized PAE-derived coupling distributions;
+   - scans Gaussian kernel width to test whether sharpening reduces coupling entropy;
+   - compares ACP and FabZ entropy in symmetric (M1) and directed (M2) representations;
+   - relates chain-level entropy to the existing 6D chain participation analysis from notebook 03.
+
 `manuscript/03_four_operator_6x6_allmodels.ipynb` remains a specialized
 four-operator analysis. It is not required before notebooks 01, 04, or 05 and
 is intentionally left unchanged during this cleanup because the current file
