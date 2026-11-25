@@ -1,0 +1,841 @@
+system,operator,sigma,chain_type,scope,target,n,design_rank,partial_r
+1:1,M1,2.5,ACP,all,plddt_ca,78,4,-0.401875851584426
+1:1,M1,2.5,ACP,all,plddt_atom_mean,78,4,-0.36071980585596847
+1:1,M1,2.5,ACP,intra,plddt_ca,78,4,-0.2637052222514786
+1:1,M1,2.5,ACP,intra,plddt_atom_mean,78,4,-0.2800630351988107
+1:1,M1,2.5,ACP,inter,plddt_ca,78,4,-0.3362541524926934
+1:1,M1,2.5,ACP,inter,plddt_atom_mean,78,4,-0.2665200659364801
+1:1,M1,2.5,FabZ,all,plddt_ca,151,4,-0.22713324574388
+1:1,M1,2.5,FabZ,all,plddt_atom_mean,151,4,-0.17423481196053484
+1:1,M1,2.5,FabZ,intra,plddt_ca,151,4,-0.2041383951404045
+1:1,M1,2.5,FabZ,intra,plddt_atom_mean,151,4,-0.17661120465582472
+1:1,M1,2.5,FabZ,inter,plddt_ca,151,4,0.6116890643772851
+1:1,M1,2.5,FabZ,inter,plddt_atom_mean,151,4,0.6600530100639106
+1:1,M1,5.0,ACP,all,plddt_ca,78,4,-0.7183101431924684
+1:1,M1,5.0,ACP,all,plddt_atom_mean,78,4,-0.6445832206094261
+1:1,M1,5.0,ACP,intra,plddt_ca,78,4,-0.44952431283089195
+1:1,M1,5.0,ACP,intra,plddt_atom_mean,78,4,-0.5205316039951277
+1:1,M1,5.0,ACP,inter,plddt_ca,78,4,-0.1737414906214002
+1:1,M1,5.0,ACP,inter,plddt_atom_mean,78,4,-0.008094459205273335
+1:1,M1,5.0,FabZ,all,plddt_ca,151,4,-0.2575458204315831
+1:1,M1,5.0,FabZ,all,plddt_atom_mean,151,4,-0.2804524539047255
+1:1,M1,5.0,FabZ,intra,plddt_ca,151,4,-0.21552749163933138
+1:1,M1,5.0,FabZ,intra,plddt_atom_mean,151,4,-0.24926459727529346
+1:1,M1,5.0,FabZ,inter,plddt_ca,151,4,0.7389413940241379
+1:1,M1,5.0,FabZ,inter,plddt_atom_mean,151,4,0.7503618411431942
+1:1,M1,10.0,ACP,all,plddt_ca,78,4,0.40316627380431136
+1:1,M1,10.0,ACP,all,plddt_atom_mean,78,4,0.39628668902657443
+1:1,M1,10.0,ACP,intra,plddt_ca,78,4,0.33275223906573437
+1:1,M1,10.0,ACP,intra,plddt_atom_mean,78,4,0.316560982994059
+1:1,M1,10.0,ACP,inter,plddt_ca,78,4,0.03012396614181435
+1:1,M1,10.0,ACP,inter,plddt_atom_mean,78,4,0.14720254919224884
+1:1,M1,10.0,FabZ,all,plddt_ca,151,4,-0.2987301112306997
+1:1,M1,10.0,FabZ,all,plddt_atom_mean,151,4,-0.40229998454850213
+1:1,M1,10.0,FabZ,intra,plddt_ca,151,4,-0.11562593982564967
+1:1,M1,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.3476113467985242
+1:1,M1,10.0,FabZ,inter,plddt_ca,151,4,0.4732947830242646
+1:1,M1,10.0,FabZ,inter,plddt_atom_mean,151,4,0.47476728052129546
+1:1,M1,20.0,ACP,all,plddt_ca,78,4,-0.03242066967259197
+1:1,M1,20.0,ACP,all,plddt_atom_mean,78,4,0.08745829104158281
+1:1,M1,20.0,ACP,intra,plddt_ca,78,4,0.5415129165185554
+1:1,M1,20.0,ACP,intra,plddt_atom_mean,78,4,0.5260309862233132
+1:1,M1,20.0,ACP,inter,plddt_ca,78,4,-0.5363625312675714
+1:1,M1,20.0,ACP,inter,plddt_atom_mean,78,4,-0.4631423114881788
+1:1,M1,20.0,FabZ,all,plddt_ca,151,4,0.037203795854463616
+1:1,M1,20.0,FabZ,all,plddt_atom_mean,151,4,0.05708778876493591
+1:1,M1,20.0,FabZ,intra,plddt_ca,151,4,0.11595893040915492
+1:1,M1,20.0,FabZ,intra,plddt_atom_mean,151,4,0.2052036871194432
+1:1,M1,20.0,FabZ,inter,plddt_ca,151,4,-0.37273010283526814
+1:1,M1,20.0,FabZ,inter,plddt_atom_mean,151,4,-0.3619226843950903
+1:1,M1,50.0,ACP,all,plddt_ca,78,4,0.006378700007726826
+1:1,M1,50.0,ACP,all,plddt_atom_mean,78,4,0.11663596541671527
+1:1,M1,50.0,ACP,intra,plddt_ca,78,4,0.5756278803571944
+1:1,M1,50.0,ACP,intra,plddt_atom_mean,78,4,0.5559412286753347
+1:1,M1,50.0,ACP,inter,plddt_ca,78,4,0.14816816437041502
+1:1,M1,50.0,ACP,inter,plddt_atom_mean,78,4,0.012140989015647932
+1:1,M1,50.0,FabZ,all,plddt_ca,151,4,0.1324107827614053
+1:1,M1,50.0,FabZ,all,plddt_atom_mean,151,4,0.19776081505054
+1:1,M1,50.0,FabZ,intra,plddt_ca,151,4,0.11040195523701805
+1:1,M1,50.0,FabZ,intra,plddt_atom_mean,151,4,0.22953410475893257
+1:1,M1,50.0,FabZ,inter,plddt_ca,151,4,-0.5419199035223938
+1:1,M1,50.0,FabZ,inter,plddt_atom_mean,151,4,-0.556346333601155
+1:1,M2,2.5,ACP,all,plddt_ca,78,4,-0.14952548116716272
+1:1,M2,2.5,ACP,all,plddt_atom_mean,78,4,-0.10303961979920415
+1:1,M2,2.5,ACP,intra,plddt_ca,78,4,-0.2310450745655084
+1:1,M2,2.5,ACP,intra,plddt_atom_mean,78,4,-0.18035484103224209
+1:1,M2,2.5,ACP,inter,plddt_ca,78,4,0.09959108080880855
+1:1,M2,2.5,ACP,inter,plddt_atom_mean,78,4,0.004777913582211782
+1:1,M2,2.5,FabZ,all,plddt_ca,151,4,-0.34540156654372106
+1:1,M2,2.5,FabZ,all,plddt_atom_mean,151,4,-0.2611873018308516
+1:1,M2,2.5,FabZ,intra,plddt_ca,151,4,0.10603815099329116
+1:1,M2,2.5,FabZ,intra,plddt_atom_mean,151,4,0.1055296427675968
+1:1,M2,2.5,FabZ,inter,plddt_ca,151,4,0.45619284521265624
+1:1,M2,2.5,FabZ,inter,plddt_atom_mean,151,4,0.5125278167206163
+1:1,M2,5.0,ACP,all,plddt_ca,78,4,-0.32455625920338255
+1:1,M2,5.0,ACP,all,plddt_atom_mean,78,4,-0.3581417297872743
+1:1,M2,5.0,ACP,intra,plddt_ca,78,4,-0.37631713233308767
+1:1,M2,5.0,ACP,intra,plddt_atom_mean,78,4,-0.4145507876678287
+1:1,M2,5.0,ACP,inter,plddt_ca,78,4,0.268456477674244
+1:1,M2,5.0,ACP,inter,plddt_atom_mean,78,4,0.1324144992542501
+1:1,M2,5.0,FabZ,all,plddt_ca,151,4,-0.13382460600406906
+1:1,M2,5.0,FabZ,all,plddt_atom_mean,151,4,-0.16760185221634405
+1:1,M2,5.0,FabZ,intra,plddt_ca,151,4,0.10962258017749407
+1:1,M2,5.0,FabZ,intra,plddt_atom_mean,151,4,0.032476330724610376
+1:1,M2,5.0,FabZ,inter,plddt_ca,151,4,0.5186635584550963
+1:1,M2,5.0,FabZ,inter,plddt_atom_mean,151,4,0.44831012315441315
+1:1,M2,10.0,ACP,all,plddt_ca,78,4,-0.6840689362785836
+1:1,M2,10.0,ACP,all,plddt_atom_mean,78,4,-0.6541240674319234
+1:1,M2,10.0,ACP,intra,plddt_ca,78,4,-0.031240730963229497
+1:1,M2,10.0,ACP,intra,plddt_atom_mean,78,4,-0.10765803523002332
+1:1,M2,10.0,ACP,inter,plddt_ca,78,4,0.4293924943755303
+1:1,M2,10.0,ACP,inter,plddt_atom_mean,78,4,0.22240861381593754
+1:1,M2,10.0,FabZ,all,plddt_ca,151,4,0.07801917964365485
+1:1,M2,10.0,FabZ,all,plddt_atom_mean,151,4,-0.09808996651941025
+1:1,M2,10.0,FabZ,intra,plddt_ca,151,4,0.17556420469316017
+1:1,M2,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.007441822888280829
+1:1,M2,10.0,FabZ,inter,plddt_ca,151,4,0.17699939440098011
+1:1,M2,10.0,FabZ,inter,plddt_atom_mean,151,4,0.09712592816392902
+1:1,M2,20.0,ACP,all,plddt_ca,78,4,0.46021998454677987
+1:1,M2,20.0,ACP,all,plddt_atom_mean,78,4,0.42596182076431044
+1:1,M2,20.0,ACP,intra,plddt_ca,78,4,0.14432545507645714
+1:1,M2,20.0,ACP,intra,plddt_atom_mean,78,4,0.14395280022525636
+1:1,M2,20.0,ACP,inter,plddt_ca,78,4,-0.3387918128913358
+1:1,M2,20.0,ACP,inter,plddt_atom_mean,78,4,-0.20911825346569757
+1:1,M2,20.0,FabZ,all,plddt_ca,151,4,-0.006137624613667274
+1:1,M2,20.0,FabZ,all,plddt_atom_mean,151,4,0.02135608868312908
+1:1,M2,20.0,FabZ,intra,plddt_ca,151,4,-0.1065746002451575
+1:1,M2,20.0,FabZ,intra,plddt_atom_mean,151,4,-0.04812686289218219
+1:1,M2,20.0,FabZ,inter,plddt_ca,151,4,-0.20367748517991077
+1:1,M2,20.0,FabZ,inter,plddt_atom_mean,151,4,-0.20080915052704776
+1:1,M2,50.0,ACP,all,plddt_ca,78,4,0.7377149897626379
+1:1,M2,50.0,ACP,all,plddt_atom_mean,78,4,0.687962337398806
+1:1,M2,50.0,ACP,intra,plddt_ca,78,4,0.1824068195498124
+1:1,M2,50.0,ACP,intra,plddt_atom_mean,78,4,0.20989083595330896
+1:1,M2,50.0,ACP,inter,plddt_ca,78,4,-0.35572601617739125
+1:1,M2,50.0,ACP,inter,plddt_atom_mean,78,4,-0.22959715684304408
+1:1,M2,50.0,FabZ,all,plddt_ca,151,4,-0.07110653502067918
+1:1,M2,50.0,FabZ,all,plddt_atom_mean,151,4,0.03273655211925454
+1:1,M2,50.0,FabZ,intra,plddt_ca,151,4,-0.04488097723081815
+1:1,M2,50.0,FabZ,intra,plddt_atom_mean,151,4,0.04313004860653364
+1:1,M2,50.0,FabZ,inter,plddt_ca,151,4,-0.3659391920776444
+1:1,M2,50.0,FabZ,inter,plddt_atom_mean,151,4,-0.36274242684095204
+2:2,M1,2.5,ACP,all,plddt_ca,78,4,-0.10708553654679791
+2:2,M1,2.5,ACP,all,plddt_atom_mean,78,4,-0.14757898837837852
+2:2,M1,2.5,ACP,intra,plddt_ca,78,4,-0.34285016830057113
+2:2,M1,2.5,ACP,intra,plddt_atom_mean,78,4,-0.3585805579232784
+2:2,M1,2.5,ACP,inter,plddt_ca,78,3,0.3421573941094052
+2:2,M1,2.5,ACP,inter,plddt_atom_mean,78,3,0.337109053018684
+2:2,M1,2.5,FabZ,all,plddt_ca,151,4,-0.1661915184169635
+2:2,M1,2.5,FabZ,all,plddt_atom_mean,151,4,-0.1923071720457001
+2:2,M1,2.5,FabZ,intra,plddt_ca,151,4,-0.22027857089187391
+2:2,M1,2.5,FabZ,intra,plddt_atom_mean,151,4,-0.20921416545808805
+2:2,M1,2.5,FabZ,inter,plddt_ca,151,4,0.31501292956246446
+2:2,M1,2.5,FabZ,inter,plddt_atom_mean,151,4,0.26808730247905077
+2:2,M1,5.0,ACP,all,plddt_ca,78,4,-0.6171507198053291
+2:2,M1,5.0,ACP,all,plddt_atom_mean,78,4,-0.5367523337467913
+2:2,M1,5.0,ACP,intra,plddt_ca,78,4,-0.510791445113619
+2:2,M1,5.0,ACP,intra,plddt_atom_mean,78,4,-0.5508118289915791
+2:2,M1,5.0,ACP,inter,plddt_ca,78,4,0.29778998184184396
+2:2,M1,5.0,ACP,inter,plddt_atom_mean,78,4,0.42056831385616245
+2:2,M1,5.0,FabZ,all,plddt_ca,151,4,0.06368117475524199
+2:2,M1,5.0,FabZ,all,plddt_atom_mean,151,4,0.03272484889943233
+2:2,M1,5.0,FabZ,intra,plddt_ca,151,4,-0.10283594016135307
+2:2,M1,5.0,FabZ,intra,plddt_atom_mean,151,4,-0.15210887314627583
+2:2,M1,5.0,FabZ,inter,plddt_ca,151,4,0.20268419354877715
+2:2,M1,5.0,FabZ,inter,plddt_atom_mean,151,4,0.1583876334519416
+2:2,M1,10.0,ACP,all,plddt_ca,78,4,0.012742991403254092
+2:2,M1,10.0,ACP,all,plddt_atom_mean,78,4,0.023222835816887128
+2:2,M1,10.0,ACP,intra,plddt_ca,78,4,0.46909868390669457
+2:2,M1,10.0,ACP,intra,plddt_atom_mean,78,4,0.4371872882980285
+2:2,M1,10.0,ACP,inter,plddt_ca,78,4,0.5386157324576476
+2:2,M1,10.0,ACP,inter,plddt_atom_mean,78,4,0.6204637642948444
+2:2,M1,10.0,FabZ,all,plddt_ca,151,4,0.0908593946750511
+2:2,M1,10.0,FabZ,all,plddt_atom_mean,151,4,0.12998558959975004
+2:2,M1,10.0,FabZ,intra,plddt_ca,151,4,-0.24267897510473835
+2:2,M1,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.37658710532055395
+2:2,M1,10.0,FabZ,inter,plddt_ca,151,4,-0.4569421885459881
+2:2,M1,10.0,FabZ,inter,plddt_atom_mean,151,4,-0.3637563139886664
+2:2,M1,20.0,ACP,all,plddt_ca,78,4,-0.2786516674125854
+2:2,M1,20.0,ACP,all,plddt_atom_mean,78,4,-0.21547425952956306
+2:2,M1,20.0,ACP,intra,plddt_ca,78,4,0.6403579049134984
+2:2,M1,20.0,ACP,intra,plddt_atom_mean,78,4,0.6029096819936148
+2:2,M1,20.0,ACP,inter,plddt_ca,78,4,0.31415464007873134
+2:2,M1,20.0,ACP,inter,plddt_atom_mean,78,4,0.2723489087774251
+2:2,M1,20.0,FabZ,all,plddt_ca,151,4,-0.41989769599920274
+2:2,M1,20.0,FabZ,all,plddt_atom_mean,151,4,-0.3832678104435967
+2:2,M1,20.0,FabZ,intra,plddt_ca,151,4,0.02219677997827639
+2:2,M1,20.0,FabZ,intra,plddt_atom_mean,151,4,0.11664804524323426
+2:2,M1,20.0,FabZ,inter,plddt_ca,151,4,0.0769178711754479
+2:2,M1,20.0,FabZ,inter,plddt_atom_mean,151,4,0.17829733316476318
+2:2,M1,50.0,ACP,all,plddt_ca,78,4,0.160836949044397
+2:2,M1,50.0,ACP,all,plddt_atom_mean,78,4,0.2076874263902833
+2:2,M1,50.0,ACP,intra,plddt_ca,78,4,0.6610500820688232
+2:2,M1,50.0,ACP,intra,plddt_atom_mean,78,4,0.6200224199789409
+2:2,M1,50.0,ACP,inter,plddt_ca,78,4,-0.027589369232267336
+2:2,M1,50.0,ACP,inter,plddt_atom_mean,78,4,-0.13286070657459775
+2:2,M1,50.0,FabZ,all,plddt_ca,151,4,-0.010222114661469595
+2:2,M1,50.0,FabZ,all,plddt_atom_mean,151,4,0.020047229661104678
+2:2,M1,50.0,FabZ,intra,plddt_ca,151,4,0.03729514863316897
+2:2,M1,50.0,FabZ,intra,plddt_atom_mean,151,4,0.15906468206637459
+2:2,M1,50.0,FabZ,inter,plddt_ca,151,4,0.08822099799934642
+2:2,M1,50.0,FabZ,inter,plddt_atom_mean,151,4,0.11174276460752021
+2:2,M2,2.5,ACP,all,plddt_ca,78,4,-0.26139233543687296
+2:2,M2,2.5,ACP,all,plddt_atom_mean,78,4,-0.211504093828017
+2:2,M2,2.5,ACP,intra,plddt_ca,78,4,-0.34594498673272167
+2:2,M2,2.5,ACP,intra,plddt_atom_mean,78,4,-0.32659619119378575
+2:2,M2,2.5,ACP,inter,plddt_ca,78,4,-0.08729179585314288
+2:2,M2,2.5,ACP,inter,plddt_atom_mean,78,4,-0.14269533714203572
+2:2,M2,2.5,FabZ,all,plddt_ca,151,4,-0.10456749314249171
+2:2,M2,2.5,FabZ,all,plddt_atom_mean,151,4,-0.08807387693201699
+2:2,M2,2.5,FabZ,intra,plddt_ca,151,4,-0.02124231013817089
+2:2,M2,2.5,FabZ,intra,plddt_atom_mean,151,4,-0.00014363627912473008
+2:2,M2,2.5,FabZ,inter,plddt_ca,151,4,0.47729832059684585
+2:2,M2,2.5,FabZ,inter,plddt_atom_mean,151,4,0.43415301818658114
+2:2,M2,5.0,ACP,all,plddt_ca,78,4,-0.25426149018624716
+2:2,M2,5.0,ACP,all,plddt_atom_mean,78,4,-0.2563384141105768
+2:2,M2,5.0,ACP,intra,plddt_ca,78,4,-0.4826416369274186
+2:2,M2,5.0,ACP,intra,plddt_atom_mean,78,4,-0.5098225223907804
+2:2,M2,5.0,ACP,inter,plddt_ca,78,4,0.20212837922722224
+2:2,M2,5.0,ACP,inter,plddt_atom_mean,78,4,0.1599707649219064
+2:2,M2,5.0,FabZ,all,plddt_ca,151,4,0.264266616290927
+2:2,M2,5.0,FabZ,all,plddt_atom_mean,151,4,0.19055201032086316
+2:2,M2,5.0,FabZ,intra,plddt_ca,151,4,0.08135404272981028
+2:2,M2,5.0,FabZ,intra,plddt_atom_mean,151,4,0.010401640213659276
+2:2,M2,5.0,FabZ,inter,plddt_ca,151,4,0.11855800580354106
+2:2,M2,5.0,FabZ,inter,plddt_atom_mean,151,4,0.08515179530634767
+2:2,M2,10.0,ACP,all,plddt_ca,78,4,-0.3492173734319131
+2:2,M2,10.0,ACP,all,plddt_atom_mean,78,4,-0.2622099721554345
+2:2,M2,10.0,ACP,intra,plddt_ca,78,4,0.1749712171233729
+2:2,M2,10.0,ACP,intra,plddt_atom_mean,78,4,0.0938940437052296
+2:2,M2,10.0,ACP,inter,plddt_ca,78,4,0.5700171077133704
+2:2,M2,10.0,ACP,inter,plddt_atom_mean,78,4,0.5689723965338898
+2:2,M2,10.0,FabZ,all,plddt_ca,151,4,-0.11038585283739119
+2:2,M2,10.0,FabZ,all,plddt_atom_mean,151,4,-0.05693052832503519
+2:2,M2,10.0,FabZ,intra,plddt_ca,151,4,0.015072588980808085
+2:2,M2,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.10819958531564004
+2:2,M2,10.0,FabZ,inter,plddt_ca,151,4,0.12089188039574159
+2:2,M2,10.0,FabZ,inter,plddt_atom_mean,151,4,0.06162385158933532
+2:2,M2,20.0,ACP,all,plddt_ca,78,4,-0.41891912616300825
+2:2,M2,20.0,ACP,all,plddt_atom_mean,78,4,-0.3352078911193803
+2:2,M2,20.0,ACP,intra,plddt_ca,78,4,0.353275787923203
+2:2,M2,20.0,ACP,intra,plddt_atom_mean,78,4,0.32600880158139933
+2:2,M2,20.0,ACP,inter,plddt_ca,78,4,-0.23282129166194027
+2:2,M2,20.0,ACP,inter,plddt_atom_mean,78,4,-0.1418981154214795
+2:2,M2,20.0,FabZ,all,plddt_ca,151,4,-0.0006077857111421659
+2:2,M2,20.0,FabZ,all,plddt_atom_mean,151,4,-0.004479621332901572
+2:2,M2,20.0,FabZ,intra,plddt_ca,151,4,0.016760781105136624
+2:2,M2,20.0,FabZ,intra,plddt_atom_mean,151,4,0.060404380065211816
+2:2,M2,20.0,FabZ,inter,plddt_ca,151,4,0.3803565575638712
+2:2,M2,20.0,FabZ,inter,plddt_atom_mean,151,4,0.43783853084163127
+2:2,M2,50.0,ACP,all,plddt_ca,78,4,0.8321752167867931
+2:2,M2,50.0,ACP,all,plddt_atom_mean,78,4,0.7807402896848589
+2:2,M2,50.0,ACP,intra,plddt_ca,78,4,0.36151128177901626
+2:2,M2,50.0,ACP,intra,plddt_atom_mean,78,4,0.37958353576235565
+2:2,M2,50.0,ACP,inter,plddt_ca,78,4,-0.43006161407758337
+2:2,M2,50.0,ACP,inter,plddt_atom_mean,78,4,-0.37772724328138824
+2:2,M2,50.0,FabZ,all,plddt_ca,151,4,0.03996690202371463
+2:2,M2,50.0,FabZ,all,plddt_atom_mean,151,4,0.06272720577355947
+2:2,M2,50.0,FabZ,intra,plddt_ca,151,4,0.025099134149691643
+2:2,M2,50.0,FabZ,intra,plddt_atom_mean,151,4,0.11615830674323342
+2:2,M2,50.0,FabZ,inter,plddt_ca,151,4,0.19311509139625596
+2:2,M2,50.0,FabZ,inter,plddt_atom_mean,151,4,0.2517094167973822
+3:3,M1,2.5,ACP,all,plddt_ca,78,4,0.16562291687697012
+3:3,M1,2.5,ACP,all,plddt_atom_mean,78,4,0.06824730024447707
+3:3,M1,2.5,ACP,intra,plddt_ca,78,4,-0.3053106104526962
+3:3,M1,2.5,ACP,intra,plddt_atom_mean,78,4,-0.3345753267887934
+3:3,M1,2.5,ACP,inter,plddt_ca,78,3,0.5239187185869201
+3:3,M1,2.5,ACP,inter,plddt_atom_mean,78,3,0.475952267200571
+3:3,M1,2.5,FabZ,all,plddt_ca,151,4,-0.0871805675297496
+3:3,M1,2.5,FabZ,all,plddt_atom_mean,151,4,-0.12200605672789389
+3:3,M1,2.5,FabZ,intra,plddt_ca,151,4,-0.20052044256083867
+3:3,M1,2.5,FabZ,intra,plddt_atom_mean,151,4,-0.20694937795303825
+3:3,M1,2.5,FabZ,inter,plddt_ca,151,4,0.3093321553290634
+3:3,M1,2.5,FabZ,inter,plddt_atom_mean,151,4,0.2813046231392842
+3:3,M1,5.0,ACP,all,plddt_ca,78,4,-0.361018482067836
+3:3,M1,5.0,ACP,all,plddt_atom_mean,78,4,-0.30471235932050705
+3:3,M1,5.0,ACP,intra,plddt_ca,78,4,-0.4658211597893907
+3:3,M1,5.0,ACP,intra,plddt_atom_mean,78,4,-0.5020295893039346
+3:3,M1,5.0,ACP,inter,plddt_ca,78,4,-0.08371995686534225
+3:3,M1,5.0,ACP,inter,plddt_atom_mean,78,4,0.018996749210232016
+3:3,M1,5.0,FabZ,all,plddt_ca,151,4,-0.21007721835114768
+3:3,M1,5.0,FabZ,all,plddt_atom_mean,151,4,-0.1646957009386931
+3:3,M1,5.0,FabZ,intra,plddt_ca,151,4,-0.10457761532274659
+3:3,M1,5.0,FabZ,intra,plddt_atom_mean,151,4,-0.13919605644325042
+3:3,M1,5.0,FabZ,inter,plddt_ca,151,4,0.24261983743420976
+3:3,M1,5.0,FabZ,inter,plddt_atom_mean,151,4,0.21272831539185907
+3:3,M1,10.0,ACP,all,plddt_ca,78,4,-0.3724127221369682
+3:3,M1,10.0,ACP,all,plddt_atom_mean,78,4,-0.28775137094181485
+3:3,M1,10.0,ACP,intra,plddt_ca,78,4,0.4572322109003195
+3:3,M1,10.0,ACP,intra,plddt_atom_mean,78,4,0.41745196997308964
+3:3,M1,10.0,ACP,inter,plddt_ca,78,4,0.2494624873946661
+3:3,M1,10.0,ACP,inter,plddt_atom_mean,78,4,0.2774963426267564
+3:3,M1,10.0,FabZ,all,plddt_ca,151,4,0.4038406357848954
+3:3,M1,10.0,FabZ,all,plddt_atom_mean,151,4,0.3309083846970583
+3:3,M1,10.0,FabZ,intra,plddt_ca,151,4,-0.3488174340248563
+3:3,M1,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.4378557324381249
+3:3,M1,10.0,FabZ,inter,plddt_ca,151,4,-0.2507147319870665
+3:3,M1,10.0,FabZ,inter,plddt_atom_mean,151,4,-0.2535056654920416
+3:3,M1,20.0,ACP,all,plddt_ca,78,4,-0.02470814679453229
+3:3,M1,20.0,ACP,all,plddt_atom_mean,78,4,-0.04849081390691724
+3:3,M1,20.0,ACP,intra,plddt_ca,78,4,0.5526489780024502
+3:3,M1,20.0,ACP,intra,plddt_atom_mean,78,4,0.514006645578333
+3:3,M1,20.0,ACP,inter,plddt_ca,78,4,0.394662024003325
+3:3,M1,20.0,ACP,inter,plddt_atom_mean,78,4,0.2546258755780936
+3:3,M1,20.0,FabZ,all,plddt_ca,151,4,-0.5062884490523126
+3:3,M1,20.0,FabZ,all,plddt_atom_mean,151,4,-0.40603162250013614
+3:3,M1,20.0,FabZ,intra,plddt_ca,151,4,0.02895745475325867
+3:3,M1,20.0,FabZ,intra,plddt_atom_mean,151,4,0.07794405862675795
+3:3,M1,20.0,FabZ,inter,plddt_ca,151,4,-0.22712901414375272
+3:3,M1,20.0,FabZ,inter,plddt_atom_mean,151,4,-0.08390602396755209
+3:3,M1,50.0,ACP,all,plddt_ca,78,4,0.4886643098638795
+3:3,M1,50.0,ACP,all,plddt_atom_mean,78,4,0.4438691308953025
+3:3,M1,50.0,ACP,intra,plddt_ca,78,4,0.5621245614720054
+3:3,M1,50.0,ACP,intra,plddt_atom_mean,78,4,0.5220980356819587
+3:3,M1,50.0,ACP,inter,plddt_ca,78,4,0.27017755643752606
+3:3,M1,50.0,ACP,inter,plddt_atom_mean,78,4,0.07722173394414496
+3:3,M1,50.0,FabZ,all,plddt_ca,151,4,0.14468259459667546
+3:3,M1,50.0,FabZ,all,plddt_atom_mean,151,4,0.19582653132787917
+3:3,M1,50.0,FabZ,intra,plddt_ca,151,4,0.11137787215577567
+3:3,M1,50.0,FabZ,intra,plddt_atom_mean,151,4,0.1899123356807705
+3:3,M1,50.0,FabZ,inter,plddt_ca,151,4,-0.3223964815950478
+3:3,M1,50.0,FabZ,inter,plddt_atom_mean,151,4,-0.24493133265939504
+3:3,M2,2.5,ACP,all,plddt_ca,78,4,-0.3320940428401987
+3:3,M2,2.5,ACP,all,plddt_atom_mean,78,4,-0.27985354680543056
+3:3,M2,2.5,ACP,intra,plddt_ca,78,4,-0.2964273312570184
+3:3,M2,2.5,ACP,intra,plddt_atom_mean,78,4,-0.28273945945311807
+3:3,M2,2.5,ACP,inter,plddt_ca,78,3,0.41265873440063855
+3:3,M2,2.5,ACP,inter,plddt_atom_mean,78,3,0.3485657799795175
+3:3,M2,2.5,FabZ,all,plddt_ca,151,4,0.2525827364711677
+3:3,M2,2.5,FabZ,all,plddt_atom_mean,151,4,0.21804944384746405
+3:3,M2,2.5,FabZ,intra,plddt_ca,151,4,0.04252208308388925
+3:3,M2,2.5,FabZ,intra,plddt_atom_mean,151,4,0.03556993992114142
+3:3,M2,2.5,FabZ,inter,plddt_ca,151,4,0.35322796477244883
+3:3,M2,2.5,FabZ,inter,plddt_atom_mean,151,4,0.31425285154930443
+3:3,M2,5.0,ACP,all,plddt_ca,78,4,-0.27459961700434704
+3:3,M2,5.0,ACP,all,plddt_atom_mean,78,4,-0.2875320410146336
+3:3,M2,5.0,ACP,intra,plddt_ca,78,4,-0.3637703543906082
+3:3,M2,5.0,ACP,intra,plddt_atom_mean,78,4,-0.40131366053908196
+3:3,M2,5.0,ACP,inter,plddt_ca,78,4,0.30868767788553436
+3:3,M2,5.0,ACP,inter,plddt_atom_mean,78,4,0.3038316152179148
+3:3,M2,5.0,FabZ,all,plddt_ca,151,4,0.2111721055473041
+3:3,M2,5.0,FabZ,all,plddt_atom_mean,151,4,0.16901681477516625
+3:3,M2,5.0,FabZ,intra,plddt_ca,151,4,0.05242150086300135
+3:3,M2,5.0,FabZ,intra,plddt_atom_mean,151,4,0.0029705450827576777
+3:3,M2,5.0,FabZ,inter,plddt_ca,151,4,0.31170480585377713
+3:3,M2,5.0,FabZ,inter,plddt_atom_mean,151,4,0.2722039304119446
+3:3,M2,10.0,ACP,all,plddt_ca,78,4,0.17654490165415088
+3:3,M2,10.0,ACP,all,plddt_atom_mean,78,4,0.2021002849005435
+3:3,M2,10.0,ACP,intra,plddt_ca,78,4,0.20150122066976747
+3:3,M2,10.0,ACP,intra,plddt_atom_mean,78,4,0.12005173159533551
+3:3,M2,10.0,ACP,inter,plddt_ca,78,4,0.701962848411062
+3:3,M2,10.0,ACP,inter,plddt_atom_mean,78,4,0.7168228631264069
+3:3,M2,10.0,FabZ,all,plddt_ca,151,4,-0.035649395867752585
+3:3,M2,10.0,FabZ,all,plddt_atom_mean,151,4,-0.012566397488543268
+3:3,M2,10.0,FabZ,intra,plddt_ca,151,4,-0.1113032204251847
+3:3,M2,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.20140120649851542
+3:3,M2,10.0,FabZ,inter,plddt_ca,151,4,0.2382297244787598
+3:3,M2,10.0,FabZ,inter,plddt_atom_mean,151,4,0.23438725837962013
+3:3,M2,20.0,ACP,all,plddt_ca,78,4,-0.31452524139196597
+3:3,M2,20.0,ACP,all,plddt_atom_mean,78,4,-0.22783159618187687
+3:3,M2,20.0,ACP,intra,plddt_ca,78,4,0.28139189770368794
+3:3,M2,20.0,ACP,intra,plddt_atom_mean,78,4,0.26491506879364063
+3:3,M2,20.0,ACP,inter,plddt_ca,78,4,-0.03653624020965378
+3:3,M2,20.0,ACP,inter,plddt_atom_mean,78,4,0.02451837472786426
+3:3,M2,20.0,FabZ,all,plddt_ca,151,4,0.25226261074713
+3:3,M2,20.0,FabZ,all,plddt_atom_mean,151,4,0.25142070007579004
+3:3,M2,20.0,FabZ,intra,plddt_ca,151,4,0.01151892688169409
+3:3,M2,20.0,FabZ,intra,plddt_atom_mean,151,4,0.05074928375160227
+3:3,M2,20.0,FabZ,inter,plddt_ca,151,4,-0.16501563673736608
+3:3,M2,20.0,FabZ,inter,plddt_atom_mean,151,4,-0.08412548980949917
+3:3,M2,50.0,ACP,all,plddt_ca,78,4,0.46530891160758997
+3:3,M2,50.0,ACP,all,plddt_atom_mean,78,4,0.38286750260835795
+3:3,M2,50.0,ACP,intra,plddt_ca,78,4,0.21072209189541252
+3:3,M2,50.0,ACP,intra,plddt_atom_mean,78,4,0.23630209992151008
+3:3,M2,50.0,ACP,inter,plddt_ca,78,4,-0.5180631157356261
+3:3,M2,50.0,ACP,inter,plddt_atom_mean,78,4,-0.478513316934618
+3:3,M2,50.0,FabZ,all,plddt_ca,151,4,0.36362522114287615
+3:3,M2,50.0,FabZ,all,plddt_atom_mean,151,4,0.3598507021293861
+3:3,M2,50.0,FabZ,intra,plddt_ca,151,4,0.07228306655370097
+3:3,M2,50.0,FabZ,intra,plddt_atom_mean,151,4,0.16326316581459407
+3:3,M2,50.0,FabZ,inter,plddt_ca,151,4,-0.2665847513115416
+3:3,M2,50.0,FabZ,inter,plddt_atom_mean,151,4,-0.2051723060609524
+4:4,M1,2.5,ACP,all,plddt_ca,78,4,0.13262131340735814
+4:4,M1,2.5,ACP,all,plddt_atom_mean,78,4,0.021460041051372183
+4:4,M1,2.5,ACP,intra,plddt_ca,78,4,-0.3194179270408137
+4:4,M1,2.5,ACP,intra,plddt_atom_mean,78,4,-0.36806911124225883
+4:4,M1,2.5,ACP,inter,plddt_ca,78,3,0.655721826087164
+4:4,M1,2.5,ACP,inter,plddt_atom_mean,78,3,0.6703804437213904
+4:4,M1,2.5,FabZ,all,plddt_ca,151,4,-0.04103949849519336
+4:4,M1,2.5,FabZ,all,plddt_atom_mean,151,4,-0.1055697873693554
+4:4,M1,2.5,FabZ,intra,plddt_ca,151,4,-0.061969200400281484
+4:4,M1,2.5,FabZ,intra,plddt_atom_mean,151,4,-0.09451675446086166
+4:4,M1,2.5,FabZ,inter,plddt_ca,151,4,0.6276886927150371
+4:4,M1,2.5,FabZ,inter,plddt_atom_mean,151,4,0.6044887369641384
+4:4,M1,5.0,ACP,all,plddt_ca,78,4,-0.10252635357456144
+4:4,M1,5.0,ACP,all,plddt_atom_mean,78,4,-0.1162614299691022
+4:4,M1,5.0,ACP,intra,plddt_ca,78,4,-0.45146617131115174
+4:4,M1,5.0,ACP,intra,plddt_atom_mean,78,4,-0.49015616274398727
+4:4,M1,5.0,ACP,inter,plddt_ca,78,4,0.0852586382174623
+4:4,M1,5.0,ACP,inter,plddt_atom_mean,78,4,0.23526342049944304
+4:4,M1,5.0,FabZ,all,plddt_ca,151,4,-0.06025800871685376
+4:4,M1,5.0,FabZ,all,plddt_atom_mean,151,4,0.0032728708136493473
+4:4,M1,5.0,FabZ,intra,plddt_ca,151,4,-0.03506052721604911
+4:4,M1,5.0,FabZ,intra,plddt_atom_mean,151,4,-0.07000915588393615
+4:4,M1,5.0,FabZ,inter,plddt_ca,151,4,0.5174724307356912
+4:4,M1,5.0,FabZ,inter,plddt_atom_mean,151,4,0.4550100127938546
+4:4,M1,10.0,ACP,all,plddt_ca,78,4,-0.2234660789920895
+4:4,M1,10.0,ACP,all,plddt_atom_mean,78,4,-0.14598934762433652
+4:4,M1,10.0,ACP,intra,plddt_ca,78,4,0.4325454795766023
+4:4,M1,10.0,ACP,intra,plddt_atom_mean,78,4,0.39758693947565504
+4:4,M1,10.0,ACP,inter,plddt_ca,78,4,0.28257758366453467
+4:4,M1,10.0,ACP,inter,plddt_atom_mean,78,4,0.3822756269214514
+4:4,M1,10.0,FabZ,all,plddt_ca,151,4,0.21487322019961713
+4:4,M1,10.0,FabZ,all,plddt_atom_mean,151,4,0.13492939334575801
+4:4,M1,10.0,FabZ,intra,plddt_ca,151,4,-0.3703114392753327
+4:4,M1,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.4982768696087137
+4:4,M1,10.0,FabZ,inter,plddt_ca,151,4,-0.06365945827370272
+4:4,M1,10.0,FabZ,inter,plddt_atom_mean,151,4,-0.1319271740631613
+4:4,M1,20.0,ACP,all,plddt_ca,78,4,-0.053479856011070734
+4:4,M1,20.0,ACP,all,plddt_atom_mean,78,4,-0.03625490732597893
+4:4,M1,20.0,ACP,intra,plddt_ca,78,4,0.5332655801748044
+4:4,M1,20.0,ACP,intra,plddt_atom_mean,78,4,0.49855102877992674
+4:4,M1,20.0,ACP,inter,plddt_ca,78,4,0.033427021686632745
+4:4,M1,20.0,ACP,inter,plddt_atom_mean,78,4,-0.06392981434121751
+4:4,M1,20.0,FabZ,all,plddt_ca,151,4,-0.2739235292836855
+4:4,M1,20.0,FabZ,all,plddt_atom_mean,151,4,-0.2644340722191391
+4:4,M1,20.0,FabZ,intra,plddt_ca,151,4,-0.13750321465906432
+4:4,M1,20.0,FabZ,intra,plddt_atom_mean,151,4,-0.05883355383418296
+4:4,M1,20.0,FabZ,inter,plddt_ca,151,4,0.016078208178573822
+4:4,M1,20.0,FabZ,inter,plddt_atom_mean,151,4,0.0822954530484405
+4:4,M1,50.0,ACP,all,plddt_ca,78,4,0.48396470374561285
+4:4,M1,50.0,ACP,all,plddt_atom_mean,78,4,0.4297611353944768
+4:4,M1,50.0,ACP,intra,plddt_ca,78,4,0.5429709101678613
+4:4,M1,50.0,ACP,intra,plddt_atom_mean,78,4,0.5054774980175605
+4:4,M1,50.0,ACP,inter,plddt_ca,78,4,0.022253578957749022
+4:4,M1,50.0,ACP,inter,plddt_atom_mean,78,4,-0.14571956946516726
+4:4,M1,50.0,FabZ,all,plddt_ca,151,4,0.4091717135046726
+4:4,M1,50.0,FabZ,all,plddt_atom_mean,151,4,0.4085504519393029
+4:4,M1,50.0,FabZ,intra,plddt_ca,151,4,-0.07043353912662043
+4:4,M1,50.0,FabZ,intra,plddt_atom_mean,151,4,0.039555633282804196
+4:4,M1,50.0,FabZ,inter,plddt_ca,151,4,-0.06552415497782538
+4:4,M1,50.0,FabZ,inter,plddt_atom_mean,151,4,0.014342499369742067
+4:4,M2,2.5,ACP,all,plddt_ca,78,4,-0.5262131935002758
+4:4,M2,2.5,ACP,all,plddt_atom_mean,78,4,-0.48330215661087417
+4:4,M2,2.5,ACP,intra,plddt_ca,78,4,-0.3447293295962092
+4:4,M2,2.5,ACP,intra,plddt_atom_mean,78,4,-0.33408972784911173
+4:4,M2,2.5,ACP,inter,plddt_ca,78,4,0.4425593006557303
+4:4,M2,2.5,ACP,inter,plddt_atom_mean,78,4,0.31789745681178866
+4:4,M2,2.5,FabZ,all,plddt_ca,151,4,0.25111220133653644
+4:4,M2,2.5,FabZ,all,plddt_atom_mean,151,4,0.228261710914872
+4:4,M2,2.5,FabZ,intra,plddt_ca,151,4,0.0930523332435187
+4:4,M2,2.5,FabZ,intra,plddt_atom_mean,151,4,0.09579433298727838
+4:4,M2,2.5,FabZ,inter,plddt_ca,151,4,0.39922881738140137
+4:4,M2,2.5,FabZ,inter,plddt_atom_mean,151,4,0.33248786335832065
+4:4,M2,5.0,ACP,all,plddt_ca,78,4,-0.5189537002142812
+4:4,M2,5.0,ACP,all,plddt_atom_mean,78,4,-0.5493110501926379
+4:4,M2,5.0,ACP,intra,plddt_ca,78,4,-0.33370965738672004
+4:4,M2,5.0,ACP,intra,plddt_atom_mean,78,4,-0.3760223912900337
+4:4,M2,5.0,ACP,inter,plddt_ca,78,4,0.6214644001701196
+4:4,M2,5.0,ACP,inter,plddt_atom_mean,78,4,0.6015448254264743
+4:4,M2,5.0,FabZ,all,plddt_ca,151,4,0.2262017563218446
+4:4,M2,5.0,FabZ,all,plddt_atom_mean,151,4,0.17523647794390448
+4:4,M2,5.0,FabZ,intra,plddt_ca,151,4,0.13297530373788788
+4:4,M2,5.0,FabZ,intra,plddt_atom_mean,151,4,0.06550929973155678
+4:4,M2,5.0,FabZ,inter,plddt_ca,151,4,0.2593254789071493
+4:4,M2,5.0,FabZ,inter,plddt_atom_mean,151,4,0.19626384449006803
+4:4,M2,10.0,ACP,all,plddt_ca,78,4,0.5713041941523064
+4:4,M2,10.0,ACP,all,plddt_atom_mean,78,4,0.5553435770686946
+4:4,M2,10.0,ACP,intra,plddt_ca,78,4,0.1981171710970443
+4:4,M2,10.0,ACP,intra,plddt_atom_mean,78,4,0.12459944398264074
+4:4,M2,10.0,ACP,inter,plddt_ca,78,4,0.7989323437078573
+4:4,M2,10.0,ACP,inter,plddt_atom_mean,78,4,0.7868677796117978
+4:4,M2,10.0,FabZ,all,plddt_ca,151,4,-0.2075663877266982
+4:4,M2,10.0,FabZ,all,plddt_atom_mean,151,4,-0.16536177533303553
+4:4,M2,10.0,FabZ,intra,plddt_ca,151,4,-0.25108368804132525
+4:4,M2,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.3465468317832212
+4:4,M2,10.0,FabZ,inter,plddt_ca,151,4,0.2899659186644623
+4:4,M2,10.0,FabZ,inter,plddt_atom_mean,151,4,0.19849440003475075
+4:4,M2,20.0,ACP,all,plddt_ca,78,4,-0.16327762173029317
+4:4,M2,20.0,ACP,all,plddt_atom_mean,78,4,-0.09525794881103322
+4:4,M2,20.0,ACP,intra,plddt_ca,78,4,0.2524876286946788
+4:4,M2,20.0,ACP,intra,plddt_atom_mean,78,4,0.25069532405233874
+4:4,M2,20.0,ACP,inter,plddt_ca,78,4,0.09540446197862232
+4:4,M2,20.0,ACP,inter,plddt_atom_mean,78,4,0.15450399999820766
+4:4,M2,20.0,FabZ,all,plddt_ca,151,4,0.27748207893178395
+4:4,M2,20.0,FabZ,all,plddt_atom_mean,151,4,0.30262741970617285
+4:4,M2,20.0,FabZ,intra,plddt_ca,151,4,-0.0881623627290009
+4:4,M2,20.0,FabZ,intra,plddt_atom_mean,151,4,-0.04795755168633434
+4:4,M2,20.0,FabZ,inter,plddt_ca,151,4,0.0872395055512246
+4:4,M2,20.0,FabZ,inter,plddt_atom_mean,151,4,0.1561056230211899
+4:4,M2,50.0,ACP,all,plddt_ca,78,4,0.042980595682244556
+4:4,M2,50.0,ACP,all,plddt_atom_mean,78,4,-0.016133484322220504
+4:4,M2,50.0,ACP,intra,plddt_ca,78,4,0.15727838893287618
+4:4,M2,50.0,ACP,intra,plddt_atom_mean,78,4,0.19630906739174622
+4:4,M2,50.0,ACP,inter,plddt_ca,78,4,-0.36102029443239275
+4:4,M2,50.0,ACP,inter,plddt_atom_mean,78,4,-0.3119532648593525
+4:4,M2,50.0,FabZ,all,plddt_ca,151,4,0.5539134501119766
+4:4,M2,50.0,FabZ,all,plddt_atom_mean,151,4,0.4985210201252126
+4:4,M2,50.0,FabZ,intra,plddt_ca,151,4,-0.06246029365456209
+4:4,M2,50.0,FabZ,intra,plddt_atom_mean,151,4,0.002496811901441237
+4:4,M2,50.0,FabZ,inter,plddt_ca,151,4,-0.21460655789657698
+4:4,M2,50.0,FabZ,inter,plddt_atom_mean,151,4,-0.16471188116830202
+5:5,M1,2.5,ACP,all,plddt_ca,78,4,0.43732447399063756
+5:5,M1,2.5,ACP,all,plddt_atom_mean,78,4,0.3135914944721598
+5:5,M1,2.5,ACP,intra,plddt_ca,78,4,-0.17193878163374357
+5:5,M1,2.5,ACP,intra,plddt_atom_mean,78,4,-0.21721811707593783
+5:5,M1,2.5,ACP,inter,plddt_ca,78,4,0.5401026467438832
+5:5,M1,2.5,ACP,inter,plddt_atom_mean,78,4,0.5252982609253899
+5:5,M1,2.5,FabZ,all,plddt_ca,151,4,0.037075395725803637
+5:5,M1,2.5,FabZ,all,plddt_atom_mean,151,4,-0.04324306457272147
+5:5,M1,2.5,FabZ,intra,plddt_ca,151,4,-0.15410630198710937
+5:5,M1,2.5,FabZ,intra,plddt_atom_mean,151,4,-0.1803119286436992
+5:5,M1,2.5,FabZ,inter,plddt_ca,151,4,0.3431870142166012
+5:5,M1,2.5,FabZ,inter,plddt_atom_mean,151,4,0.3626562166360775
+5:5,M1,5.0,ACP,all,plddt_ca,78,4,0.3573517584249066
+5:5,M1,5.0,ACP,all,plddt_atom_mean,78,4,0.2833978367400932
+5:5,M1,5.0,ACP,intra,plddt_ca,78,4,-0.4496488275914054
+5:5,M1,5.0,ACP,intra,plddt_atom_mean,78,4,-0.482942210782902
+5:5,M1,5.0,ACP,inter,plddt_ca,78,4,-0.11392173846600068
+5:5,M1,5.0,ACP,inter,plddt_atom_mean,78,4,0.07787326170882448
+5:5,M1,5.0,FabZ,all,plddt_ca,151,4,-0.11994131647902138
+5:5,M1,5.0,FabZ,all,plddt_atom_mean,151,4,-0.025779943054031744
+5:5,M1,5.0,FabZ,intra,plddt_ca,151,4,-0.05968465442361501
+5:5,M1,5.0,FabZ,intra,plddt_atom_mean,151,4,-0.11340645750013331
+5:5,M1,5.0,FabZ,inter,plddt_ca,151,4,0.38419827340903817
+5:5,M1,5.0,FabZ,inter,plddt_atom_mean,151,4,0.3386994609480283
+5:5,M1,10.0,ACP,all,plddt_ca,78,4,-0.19546992257154155
+5:5,M1,10.0,ACP,all,plddt_atom_mean,78,4,-0.09483279364502878
+5:5,M1,10.0,ACP,intra,plddt_ca,78,4,0.43185671439266443
+5:5,M1,10.0,ACP,intra,plddt_atom_mean,78,4,0.3975402567055034
+5:5,M1,10.0,ACP,inter,plddt_ca,78,4,-0.1358975936507698
+5:5,M1,10.0,ACP,inter,plddt_atom_mean,78,4,-0.026398721051833732
+5:5,M1,10.0,FabZ,all,plddt_ca,151,4,-0.006646690651624685
+5:5,M1,10.0,FabZ,all,plddt_atom_mean,151,4,-0.12473970450007282
+5:5,M1,10.0,FabZ,intra,plddt_ca,151,4,-0.36267173792984925
+5:5,M1,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.4943241203961214
+5:5,M1,10.0,FabZ,inter,plddt_ca,151,4,-0.3787375633094594
+5:5,M1,10.0,FabZ,inter,plddt_atom_mean,151,4,-0.431642967204772
+5:5,M1,20.0,ACP,all,plddt_ca,78,4,-0.23917217821935802
+5:5,M1,20.0,ACP,all,plddt_atom_mean,78,4,-0.19454370845354824
+5:5,M1,20.0,ACP,intra,plddt_ca,78,4,0.511930197560776
+5:5,M1,20.0,ACP,intra,plddt_atom_mean,78,4,0.4761128785587179
+5:5,M1,20.0,ACP,inter,plddt_ca,78,4,-0.13460392949690908
+5:5,M1,20.0,ACP,inter,plddt_atom_mean,78,4,-0.1637460402450507
+5:5,M1,20.0,FabZ,all,plddt_ca,151,4,0.08703544038868528
+5:5,M1,20.0,FabZ,all,plddt_atom_mean,151,4,0.001015905827541039
+5:5,M1,20.0,FabZ,intra,plddt_ca,151,4,-0.09689370777749343
+5:5,M1,20.0,FabZ,intra,plddt_atom_mean,151,4,-0.0007688303172959514
+5:5,M1,20.0,FabZ,inter,plddt_ca,151,4,0.11436538042342992
+5:5,M1,20.0,FabZ,inter,plddt_atom_mean,151,4,0.10776400541600942
+5:5,M1,50.0,ACP,all,plddt_ca,78,4,0.6839848012966324
+5:5,M1,50.0,ACP,all,plddt_atom_mean,78,4,0.6111123086837076
+5:5,M1,50.0,ACP,intra,plddt_ca,78,4,0.5192770056311187
+5:5,M1,50.0,ACP,intra,plddt_atom_mean,78,4,0.4804631971368084
+5:5,M1,50.0,ACP,inter,plddt_ca,78,4,0.2580532670925737
+5:5,M1,50.0,ACP,inter,plddt_atom_mean,78,4,0.1333751187614593
+5:5,M1,50.0,FabZ,all,plddt_ca,151,4,0.44907023291515497
+5:5,M1,50.0,FabZ,all,plddt_atom_mean,151,4,0.3953133935189324
+5:5,M1,50.0,FabZ,intra,plddt_ca,151,4,-0.05231758636745072
+5:5,M1,50.0,FabZ,intra,plddt_atom_mean,151,4,0.07098457244888555
+5:5,M1,50.0,FabZ,inter,plddt_ca,151,4,-0.03312758227797543
+5:5,M1,50.0,FabZ,inter,plddt_atom_mean,151,4,0.026844084446580308
+5:5,M2,2.5,ACP,all,plddt_ca,78,4,-0.3111276992956688
+5:5,M2,2.5,ACP,all,plddt_atom_mean,78,4,-0.2718432655258534
+5:5,M2,2.5,ACP,intra,plddt_ca,78,4,-0.2898982746329775
+5:5,M2,2.5,ACP,intra,plddt_atom_mean,78,4,-0.28164807836441635
+5:5,M2,2.5,ACP,inter,plddt_ca,78,4,0.2682097802862162
+5:5,M2,2.5,ACP,inter,plddt_atom_mean,78,4,0.14139292096391384
+5:5,M2,2.5,FabZ,all,plddt_ca,151,4,0.13524215087441735
+5:5,M2,2.5,FabZ,all,plddt_atom_mean,151,4,0.129507078177416
+5:5,M2,2.5,FabZ,intra,plddt_ca,151,4,0.05985493140383739
+5:5,M2,2.5,FabZ,intra,plddt_atom_mean,151,4,0.06311872043258031
+5:5,M2,2.5,FabZ,inter,plddt_ca,151,4,0.3123225220387634
+5:5,M2,2.5,FabZ,inter,plddt_atom_mean,151,4,0.33688688447840104
+5:5,M2,5.0,ACP,all,plddt_ca,78,4,-0.13533495441404889
+5:5,M2,5.0,ACP,all,plddt_atom_mean,78,4,-0.19035404723875804
+5:5,M2,5.0,ACP,intra,plddt_ca,78,4,-0.224261894207037
+5:5,M2,5.0,ACP,intra,plddt_atom_mean,78,4,-0.28265290586321873
+5:5,M2,5.0,ACP,inter,plddt_ca,78,4,0.5765670492863003
+5:5,M2,5.0,ACP,inter,plddt_atom_mean,78,4,0.5317542896305918
+5:5,M2,5.0,FabZ,all,plddt_ca,151,4,0.2147707283119324
+5:5,M2,5.0,FabZ,all,plddt_atom_mean,151,4,0.1857351644466886
+5:5,M2,5.0,FabZ,intra,plddt_ca,151,4,0.1269134573153021
+5:5,M2,5.0,FabZ,intra,plddt_atom_mean,151,4,0.040936207727247015
+5:5,M2,5.0,FabZ,inter,plddt_ca,151,4,0.2611905387788315
+5:5,M2,5.0,FabZ,inter,plddt_atom_mean,151,4,0.22162220795060067
+5:5,M2,10.0,ACP,all,plddt_ca,78,4,0.46591807441548827
+5:5,M2,10.0,ACP,all,plddt_atom_mean,78,4,0.4328425844206265
+5:5,M2,10.0,ACP,intra,plddt_ca,78,4,0.12855557086458475
+5:5,M2,10.0,ACP,intra,plddt_atom_mean,78,4,0.06575915813289335
+5:5,M2,10.0,ACP,inter,plddt_ca,78,4,0.6960608659811351
+5:5,M2,10.0,ACP,inter,plddt_atom_mean,78,4,0.6698756421494486
+5:5,M2,10.0,FabZ,all,plddt_ca,151,4,-0.1974739872247607
+5:5,M2,10.0,FabZ,all,plddt_atom_mean,151,4,-0.166171196682626
+5:5,M2,10.0,FabZ,intra,plddt_ca,151,4,-0.166505377811178
+5:5,M2,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.2668277587068971
+5:5,M2,10.0,FabZ,inter,plddt_ca,151,4,0.182195218036933
+5:5,M2,10.0,FabZ,inter,plddt_atom_mean,151,4,0.11855453970015788
+5:5,M2,20.0,ACP,all,plddt_ca,78,4,-0.07202136118373789
+5:5,M2,20.0,ACP,all,plddt_atom_mean,78,4,-0.02730697594931354
+5:5,M2,20.0,ACP,intra,plddt_ca,78,4,0.17192679122114238
+5:5,M2,20.0,ACP,intra,plddt_atom_mean,78,4,0.186808912643815
+5:5,M2,20.0,ACP,inter,plddt_ca,78,4,-0.09419012709898412
+5:5,M2,20.0,ACP,inter,plddt_atom_mean,78,4,-0.03888978566468178
+5:5,M2,20.0,FabZ,all,plddt_ca,151,4,0.15405897903475227
+5:5,M2,20.0,FabZ,all,plddt_atom_mean,151,4,0.21593297463696606
+5:5,M2,20.0,FabZ,intra,plddt_ca,151,4,-0.059077706634116045
+5:5,M2,20.0,FabZ,intra,plddt_atom_mean,151,4,-0.007311826837868637
+5:5,M2,20.0,FabZ,inter,plddt_ca,151,4,0.0992037807961138
+5:5,M2,20.0,FabZ,inter,plddt_atom_mean,151,4,0.24960065349899893
+5:5,M2,50.0,ACP,all,plddt_ca,78,4,0.3171642850410201
+5:5,M2,50.0,ACP,all,plddt_atom_mean,78,4,0.2553562912164778
+5:5,M2,50.0,ACP,intra,plddt_ca,78,4,0.04683105642213789
+5:5,M2,50.0,ACP,intra,plddt_atom_mean,78,4,0.10458809820567097
+5:5,M2,50.0,ACP,inter,plddt_ca,78,4,-0.39808907230664065
+5:5,M2,50.0,ACP,inter,plddt_atom_mean,78,4,-0.3471191539446213
+5:5,M2,50.0,FabZ,all,plddt_ca,151,4,0.3950794699754471
+5:5,M2,50.0,FabZ,all,plddt_atom_mean,151,4,0.3479354079502485
+5:5,M2,50.0,FabZ,intra,plddt_ca,151,4,-0.028713374077683818
+5:5,M2,50.0,FabZ,intra,plddt_atom_mean,151,4,0.046231088424906246
+5:5,M2,50.0,FabZ,inter,plddt_ca,151,4,-0.24785464996875217
+5:5,M2,50.0,FabZ,inter,plddt_atom_mean,151,4,-0.19364347161142764
+6:6,M1,2.5,ACP,all,plddt_ca,78,4,0.4181673399483436
+6:6,M1,2.5,ACP,all,plddt_atom_mean,78,4,0.3074759575270216
+6:6,M1,2.5,ACP,intra,plddt_ca,78,4,-0.18103087286958847
+6:6,M1,2.5,ACP,intra,plddt_atom_mean,78,4,-0.20594651120664992
+6:6,M1,2.5,ACP,inter,plddt_ca,78,4,0.4782962406262753
+6:6,M1,2.5,ACP,inter,plddt_atom_mean,78,4,0.456487833141631
+6:6,M1,2.5,FabZ,all,plddt_ca,151,4,0.07499407732442688
+6:6,M1,2.5,FabZ,all,plddt_atom_mean,151,4,0.004817128830036153
+6:6,M1,2.5,FabZ,intra,plddt_ca,151,4,-0.0856678151692518
+6:6,M1,2.5,FabZ,intra,plddt_atom_mean,151,4,-0.12648114859267154
+6:6,M1,2.5,FabZ,inter,plddt_ca,151,4,0.11620406471037138
+6:6,M1,2.5,FabZ,inter,plddt_atom_mean,151,4,0.1478235267754605
+6:6,M1,5.0,ACP,all,plddt_ca,78,4,0.3334490076071411
+6:6,M1,5.0,ACP,all,plddt_atom_mean,78,4,0.24558873711204174
+6:6,M1,5.0,ACP,intra,plddt_ca,78,4,-0.4285148818933948
+6:6,M1,5.0,ACP,intra,plddt_atom_mean,78,4,-0.46780743104693956
+6:6,M1,5.0,ACP,inter,plddt_ca,78,4,-0.00925929966801019
+6:6,M1,5.0,ACP,inter,plddt_atom_mean,78,4,0.16044571158841078
+6:6,M1,5.0,FabZ,all,plddt_ca,151,4,0.10972534770848735
+6:6,M1,5.0,FabZ,all,plddt_atom_mean,151,4,0.18778635985399064
+6:6,M1,5.0,FabZ,intra,plddt_ca,151,4,-0.09755478914152885
+6:6,M1,5.0,FabZ,intra,plddt_atom_mean,151,4,-0.14628846052876124
+6:6,M1,5.0,FabZ,inter,plddt_ca,151,4,0.11491168047712587
+6:6,M1,5.0,FabZ,inter,plddt_atom_mean,151,4,0.05298352200972928
+6:6,M1,10.0,ACP,all,plddt_ca,78,4,-0.15779618088705033
+6:6,M1,10.0,ACP,all,plddt_atom_mean,78,4,-0.05159573679065078
+6:6,M1,10.0,ACP,intra,plddt_ca,78,4,0.36811878750134736
+6:6,M1,10.0,ACP,intra,plddt_atom_mean,78,4,0.333648898759057
+6:6,M1,10.0,ACP,inter,plddt_ca,78,4,-0.22855770672901524
+6:6,M1,10.0,ACP,inter,plddt_atom_mean,78,4,-0.15900914042904887
+6:6,M1,10.0,FabZ,all,plddt_ca,151,4,-0.025621927656349224
+6:6,M1,10.0,FabZ,all,plddt_atom_mean,151,4,-0.1226809239619434
+6:6,M1,10.0,FabZ,intra,plddt_ca,151,4,-0.3716365739003571
+6:6,M1,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.5000161840351933
+6:6,M1,10.0,FabZ,inter,plddt_ca,151,4,0.09104125496895353
+6:6,M1,10.0,FabZ,inter,plddt_atom_mean,151,4,-0.03730884775463025
+6:6,M1,20.0,ACP,all,plddt_ca,78,4,-0.19416672206992697
+6:6,M1,20.0,ACP,all,plddt_atom_mean,78,4,-0.14236416439887936
+6:6,M1,20.0,ACP,intra,plddt_ca,78,4,0.4460732950244622
+6:6,M1,20.0,ACP,intra,plddt_atom_mean,78,4,0.4183183323874704
+6:6,M1,20.0,ACP,inter,plddt_ca,78,4,-0.16281613209048965
+6:6,M1,20.0,ACP,inter,plddt_atom_mean,78,4,-0.1838690674029274
+6:6,M1,20.0,FabZ,all,plddt_ca,151,4,-0.0063657220912695
+6:6,M1,20.0,FabZ,all,plddt_atom_mean,151,4,-0.1343888054415363
+6:6,M1,20.0,FabZ,intra,plddt_ca,151,4,-0.05016412221888831
+6:6,M1,20.0,FabZ,intra,plddt_atom_mean,151,4,0.05593131482479726
+6:6,M1,20.0,FabZ,inter,plddt_ca,151,4,-0.1580451575382469
+6:6,M1,20.0,FabZ,inter,plddt_atom_mean,151,4,-0.1966338281288719
+6:6,M1,50.0,ACP,all,plddt_ca,78,4,0.6734764088560078
+6:6,M1,50.0,ACP,all,plddt_atom_mean,78,4,0.6063433194361503
+6:6,M1,50.0,ACP,intra,plddt_ca,78,4,0.4510518511655661
+6:6,M1,50.0,ACP,intra,plddt_atom_mean,78,4,0.4219892611035992
+6:6,M1,50.0,ACP,inter,plddt_ca,78,4,0.30438375971186593
+6:6,M1,50.0,ACP,inter,plddt_atom_mean,78,4,0.22457462349235321
+6:6,M1,50.0,FabZ,all,plddt_ca,151,4,0.2789897849995375
+6:6,M1,50.0,FabZ,all,plddt_atom_mean,151,4,0.18742324207530323
+6:6,M1,50.0,FabZ,intra,plddt_ca,151,4,0.016308315593529132
+6:6,M1,50.0,FabZ,intra,plddt_atom_mean,151,4,0.14287733324450957
+6:6,M1,50.0,FabZ,inter,plddt_ca,151,4,0.13210305952474657
+6:6,M1,50.0,FabZ,inter,plddt_atom_mean,151,4,0.11622953454368364
+6:6,M2,2.5,ACP,all,plddt_ca,78,4,-0.4254478899312529
+6:6,M2,2.5,ACP,all,plddt_atom_mean,78,4,-0.3887450927933136
+6:6,M2,2.5,ACP,intra,plddt_ca,78,4,-0.27472171414748
+6:6,M2,2.5,ACP,intra,plddt_atom_mean,78,4,-0.2685881644081466
+6:6,M2,2.5,ACP,inter,plddt_ca,78,4,0.1132797591247024
+6:6,M2,2.5,ACP,inter,plddt_atom_mean,78,4,0.06293576006178778
+6:6,M2,2.5,FabZ,all,plddt_ca,151,4,0.09543660783316794
+6:6,M2,2.5,FabZ,all,plddt_atom_mean,151,4,0.12282409911108122
+6:6,M2,2.5,FabZ,intra,plddt_ca,151,4,0.16906111189229633
+6:6,M2,2.5,FabZ,intra,plddt_atom_mean,151,4,0.15855503223606354
+6:6,M2,2.5,FabZ,inter,plddt_ca,151,4,0.13765873575951373
+6:6,M2,2.5,FabZ,inter,plddt_atom_mean,151,4,0.1600254817262016
+6:6,M2,5.0,ACP,all,plddt_ca,78,4,-0.46366462343023024
+6:6,M2,5.0,ACP,all,plddt_atom_mean,78,4,-0.4714876522900181
+6:6,M2,5.0,ACP,intra,plddt_ca,78,4,-0.18240456981587483
+6:6,M2,5.0,ACP,intra,plddt_atom_mean,78,4,-0.23118617681966375
+6:6,M2,5.0,ACP,inter,plddt_ca,78,4,0.5903758506671407
+6:6,M2,5.0,ACP,inter,plddt_atom_mean,78,4,0.5415888586949062
+6:6,M2,5.0,FabZ,all,plddt_ca,151,4,0.2414945584775793
+6:6,M2,5.0,FabZ,all,plddt_atom_mean,151,4,0.2076360188143594
+6:6,M2,5.0,FabZ,intra,plddt_ca,151,4,0.179429873853681
+6:6,M2,5.0,FabZ,intra,plddt_atom_mean,151,4,0.07529011347511139
+6:6,M2,5.0,FabZ,inter,plddt_ca,151,4,0.12572243909811717
+6:6,M2,5.0,FabZ,inter,plddt_atom_mean,151,4,0.09939204210443213
+6:6,M2,10.0,ACP,all,plddt_ca,78,4,0.486482043881921
+6:6,M2,10.0,ACP,all,plddt_atom_mean,78,4,0.44937838524455487
+6:6,M2,10.0,ACP,intra,plddt_ca,78,4,0.08131089295828335
+6:6,M2,10.0,ACP,intra,plddt_atom_mean,78,4,0.0229723963432586
+6:6,M2,10.0,ACP,inter,plddt_ca,78,4,0.6218103647828578
+6:6,M2,10.0,ACP,inter,plddt_atom_mean,78,4,0.5671090026718567
+6:6,M2,10.0,FabZ,all,plddt_ca,151,4,-0.14104688120583075
+6:6,M2,10.0,FabZ,all,plddt_atom_mean,151,4,-0.1076408318212765
+6:6,M2,10.0,FabZ,intra,plddt_ca,151,4,-0.12900621533441767
+6:6,M2,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.229866088542397
+6:6,M2,10.0,FabZ,inter,plddt_ca,151,4,0.256260589149661
+6:6,M2,10.0,FabZ,inter,plddt_atom_mean,151,4,0.199173638532309
+6:6,M2,20.0,ACP,all,plddt_ca,78,4,0.057982388114948484
+6:6,M2,20.0,ACP,all,plddt_atom_mean,78,4,0.06089621710012781
+6:6,M2,20.0,ACP,intra,plddt_ca,78,4,0.13196980314503565
+6:6,M2,20.0,ACP,intra,plddt_atom_mean,78,4,0.13818353001115613
+6:6,M2,20.0,ACP,inter,plddt_ca,78,4,0.22567138702229234
+6:6,M2,20.0,ACP,inter,plddt_atom_mean,78,4,0.25647233976381206
+6:6,M2,20.0,FabZ,all,plddt_ca,151,4,0.162351507500537
+6:6,M2,20.0,FabZ,all,plddt_atom_mean,151,4,0.1733221154649862
+6:6,M2,20.0,FabZ,intra,plddt_ca,151,4,-0.13071173586880339
+6:6,M2,20.0,FabZ,intra,plddt_atom_mean,151,4,-0.06343708678929098
+6:6,M2,20.0,FabZ,inter,plddt_ca,151,4,-0.1330143059305256
+6:6,M2,20.0,FabZ,inter,plddt_atom_mean,151,4,-0.033914253605472
+6:6,M2,50.0,ACP,all,plddt_ca,78,4,-0.2048139580223566
+6:6,M2,50.0,ACP,all,plddt_atom_mean,78,4,-0.20620198413334814
+6:6,M2,50.0,ACP,intra,plddt_ca,78,4,0.003434948081775387
+6:6,M2,50.0,ACP,intra,plddt_atom_mean,78,4,0.05575361661289752
+6:6,M2,50.0,ACP,inter,plddt_ca,78,4,-0.24668554393109837
+6:6,M2,50.0,ACP,inter,plddt_atom_mean,78,4,-0.18516854392948373
+6:6,M2,50.0,FabZ,all,plddt_ca,151,4,0.35889002337715836
+6:6,M2,50.0,FabZ,all,plddt_atom_mean,151,4,0.33690012261216046
+6:6,M2,50.0,FabZ,intra,plddt_ca,151,4,0.006422863052788926
+6:6,M2,50.0,FabZ,intra,plddt_atom_mean,151,4,0.08765959379169765
+6:6,M2,50.0,FabZ,inter,plddt_ca,151,4,-0.18414072367640927
+6:6,M2,50.0,FabZ,inter,plddt_atom_mean,151,4,-0.10143532789351709
+ACP homodimer,M1,2.5,ACP,all,plddt_ca,78,4,-0.5200988446129575
+ACP homodimer,M1,2.5,ACP,all,plddt_atom_mean,78,4,-0.34064099248662694
+ACP homodimer,M1,2.5,ACP,intra,plddt_ca,78,4,-0.44452747317675206
+ACP homodimer,M1,2.5,ACP,intra,plddt_atom_mean,78,4,-0.3508167589097176
+ACP homodimer,M1,2.5,ACP,inter,plddt_ca,78,3,0.24623193449638076
+ACP homodimer,M1,2.5,ACP,inter,plddt_atom_mean,78,3,0.3833474718628572
+ACP homodimer,M1,5.0,ACP,all,plddt_ca,78,4,-0.6111461349722435
+ACP homodimer,M1,5.0,ACP,all,plddt_atom_mean,78,4,-0.39366005944346305
+ACP homodimer,M1,5.0,ACP,intra,plddt_ca,78,4,-0.7016811347501899
+ACP homodimer,M1,5.0,ACP,intra,plddt_atom_mean,78,4,-0.5254770970968817
+ACP homodimer,M1,5.0,ACP,inter,plddt_ca,78,4,0.22091453016540147
+ACP homodimer,M1,5.0,ACP,inter,plddt_atom_mean,78,4,0.309773001401039
+ACP homodimer,M1,10.0,ACP,all,plddt_ca,78,4,0.10675727967877295
+ACP homodimer,M1,10.0,ACP,all,plddt_atom_mean,78,4,0.012553020369321459
+ACP homodimer,M1,10.0,ACP,intra,plddt_ca,78,4,0.5207058311923904
+ACP homodimer,M1,10.0,ACP,intra,plddt_atom_mean,78,4,0.31984610798017643
+ACP homodimer,M1,10.0,ACP,inter,plddt_ca,78,4,0.0742789236170574
+ACP homodimer,M1,10.0,ACP,inter,plddt_atom_mean,78,4,0.12668761549002863
+ACP homodimer,M1,20.0,ACP,all,plddt_ca,78,4,0.41261532814636126
+ACP homodimer,M1,20.0,ACP,all,plddt_atom_mean,78,4,0.2710819298010881
+ACP homodimer,M1,20.0,ACP,intra,plddt_ca,78,4,0.6078299437580591
+ACP homodimer,M1,20.0,ACP,intra,plddt_atom_mean,78,4,0.39948345326405715
+ACP homodimer,M1,20.0,ACP,inter,plddt_ca,78,4,-0.20071066144406516
+ACP homodimer,M1,20.0,ACP,inter,plddt_atom_mean,78,4,-0.1759692327157732
+ACP homodimer,M1,50.0,ACP,all,plddt_ca,78,4,0.4793120245161847
+ACP homodimer,M1,50.0,ACP,all,plddt_atom_mean,78,4,0.31665087478488624
+ACP homodimer,M1,50.0,ACP,intra,plddt_ca,78,4,0.6031337423876316
+ACP homodimer,M1,50.0,ACP,intra,plddt_atom_mean,78,4,0.3991272623582963
+ACP homodimer,M1,50.0,ACP,inter,plddt_ca,78,4,-0.23879817601050188
+ACP homodimer,M1,50.0,ACP,inter,plddt_atom_mean,78,4,-0.2356139017146727
+ACP homodimer,M2,2.5,ACP,all,plddt_ca,78,4,-0.46274837637975375
+ACP homodimer,M2,2.5,ACP,all,plddt_atom_mean,78,4,-0.2905496796595316
+ACP homodimer,M2,2.5,ACP,intra,plddt_ca,78,4,-0.45904483056693923
+ACP homodimer,M2,2.5,ACP,intra,plddt_atom_mean,78,4,-0.3657528303223022
+ACP homodimer,M2,2.5,ACP,inter,plddt_ca,78,3,-0.04139675720214959
+ACP homodimer,M2,2.5,ACP,inter,plddt_atom_mean,78,3,0.2440872863722645
+ACP homodimer,M2,5.0,ACP,all,plddt_ca,78,4,-0.5994313034726714
+ACP homodimer,M2,5.0,ACP,all,plddt_atom_mean,78,4,-0.48318150110999686
+ACP homodimer,M2,5.0,ACP,intra,plddt_ca,78,4,-0.5689948628327846
+ACP homodimer,M2,5.0,ACP,intra,plddt_atom_mean,78,4,-0.4525526558333524
+ACP homodimer,M2,5.0,ACP,inter,plddt_ca,78,4,0.17518656966375856
+ACP homodimer,M2,5.0,ACP,inter,plddt_atom_mean,78,4,0.38629019683742877
+ACP homodimer,M2,10.0,ACP,all,plddt_ca,78,4,0.1874054500298082
+ACP homodimer,M2,10.0,ACP,all,plddt_atom_mean,78,4,0.006157003690922004
+ACP homodimer,M2,10.0,ACP,intra,plddt_ca,78,4,0.10493364358208303
+ACP homodimer,M2,10.0,ACP,intra,plddt_atom_mean,78,4,0.05907454065705253
+ACP homodimer,M2,10.0,ACP,inter,plddt_ca,78,4,0.17938485451755048
+ACP homodimer,M2,10.0,ACP,inter,plddt_atom_mean,78,4,0.30561369494089086
+ACP homodimer,M2,20.0,ACP,all,plddt_ca,78,4,-0.10676296931377954
+ACP homodimer,M2,20.0,ACP,all,plddt_atom_mean,78,4,-0.11732481347214621
+ACP homodimer,M2,20.0,ACP,intra,plddt_ca,78,4,0.47676376594811204
+ACP homodimer,M2,20.0,ACP,intra,plddt_atom_mean,78,4,0.33017131253347376
+ACP homodimer,M2,20.0,ACP,inter,plddt_ca,78,4,-0.1510934651556321
+ACP homodimer,M2,20.0,ACP,inter,plddt_atom_mean,78,4,-0.09194261086951007
+ACP homodimer,M2,50.0,ACP,all,plddt_ca,78,4,0.40485768327853816
+ACP homodimer,M2,50.0,ACP,all,plddt_atom_mean,78,4,0.19337946756792326
+ACP homodimer,M2,50.0,ACP,intra,plddt_ca,78,4,0.40856018346136863
+ACP homodimer,M2,50.0,ACP,intra,plddt_atom_mean,78,4,0.2877719503904092
+ACP homodimer,M2,50.0,ACP,inter,plddt_ca,78,4,-0.26467511341394256
+ACP homodimer,M2,50.0,ACP,inter,plddt_atom_mean,78,4,-0.2462444498016451
+FabZ homodimer,M1,2.5,FabZ,all,plddt_ca,151,4,0.1061457739266565
+FabZ homodimer,M1,2.5,FabZ,all,plddt_atom_mean,151,4,0.046618041252292054
+FabZ homodimer,M1,2.5,FabZ,intra,plddt_ca,151,4,-0.07195899031121536
+FabZ homodimer,M1,2.5,FabZ,intra,plddt_atom_mean,151,4,-0.03945491225104564
+FabZ homodimer,M1,2.5,FabZ,inter,plddt_ca,151,4,0.48940988084827236
+FabZ homodimer,M1,2.5,FabZ,inter,plddt_atom_mean,151,4,0.46289604043929716
+FabZ homodimer,M1,5.0,FabZ,all,plddt_ca,151,4,0.17031167526404364
+FabZ homodimer,M1,5.0,FabZ,all,plddt_atom_mean,151,4,0.0570281596112434
+FabZ homodimer,M1,5.0,FabZ,intra,plddt_ca,151,4,0.019806441874232368
+FabZ homodimer,M1,5.0,FabZ,intra,plddt_atom_mean,151,4,-0.11622021754414824
+FabZ homodimer,M1,5.0,FabZ,inter,plddt_ca,151,4,0.33318172618959246
+FabZ homodimer,M1,5.0,FabZ,inter,plddt_atom_mean,151,4,0.28583346927554193
+FabZ homodimer,M1,10.0,FabZ,all,plddt_ca,151,4,-0.22191867933307557
+FabZ homodimer,M1,10.0,FabZ,all,plddt_atom_mean,151,4,-0.15059189815100188
+FabZ homodimer,M1,10.0,FabZ,intra,plddt_ca,151,4,-0.2894493803739132
+FabZ homodimer,M1,10.0,FabZ,intra,plddt_atom_mean,151,4,-0.467713163487375
+FabZ homodimer,M1,10.0,FabZ,inter,plddt_ca,151,4,0.050911260453140754
+FabZ homodimer,M1,10.0,FabZ,inter,plddt_atom_mean,151,4,-0.01463418912521715
+FabZ homodimer,M1,20.0,FabZ,all,plddt_ca,151,4,0.15697297236751329
+FabZ homodimer,M1,20.0,FabZ,all,plddt_atom_mean,151,4,0.0712933251917414
+FabZ homodimer,M1,20.0,FabZ,intra,plddt_ca,151,4,0.04860716420127812
+FabZ homodimer,M1,20.0,FabZ,intra,plddt_atom_mean,151,4,0.17666632961493206
+FabZ homodimer,M1,20.0,FabZ,inter,plddt_ca,151,4,0.13392641311054235
+FabZ homodimer,M1,20.0,FabZ,inter,plddt_atom_mean,151,4,0.1458512151302668
+FabZ homodimer,M1,50.0,FabZ,all,plddt_ca,151,4,0.10549053996829443
+FabZ homodimer,M1,50.0,FabZ,all,plddt_atom_mean,151,4,0.055687919124762286
+FabZ homodimer,M1,50.0,FabZ,intra,plddt_ca,151,4,0.12814013289914053
+FabZ homodimer,M1,50.0,FabZ,intra,plddt_atom_mean,151,4,0.24812371660769564
+FabZ homodimer,M1,50.0,FabZ,inter,plddt_ca,151,4,0.3158249732934676
+FabZ homodimer,M1,50.0,FabZ,inter,plddt_atom_mean,151,4,0.27869187350846525
+FabZ homodimer,M2,2.5,FabZ,all,plddt_ca,151,4,0.2015607231346219
+FabZ homodimer,M2,2.5,FabZ,all,plddt_atom_mean,151,4,0.1756406755568482
+FabZ homodimer,M2,2.5,FabZ,intra,plddt_ca,151,4,-0.04132545390498329
+FabZ homodimer,M2,2.5,FabZ,intra,plddt_atom_mean,151,4,0.03367911756802327
+FabZ homodimer,M2,2.5,FabZ,inter,plddt_ca,151,4,-0.08511385653655189
+FabZ homodimer,M2,2.5,FabZ,inter,plddt_atom_mean,151,4,0.06159877964358129
+FabZ homodimer,M2,5.0,FabZ,all,plddt_ca,151,4,0.004264575138460352
+FabZ homodimer,M2,5.0,FabZ,all,plddt_atom_mean,151,4,-0.013433976908401148
+FabZ homodimer,M2,5.0,FabZ,intra,plddt_ca,151,4,-0.22543780214168493
+FabZ homodimer,M2,5.0,FabZ,intra,plddt_atom_mean,151,4,-0.21224908946531282
+FabZ homodimer,M2,5.0,FabZ,inter,plddt_ca,151,4,0.08865445616804882
+FabZ homodimer,M2,5.0,FabZ,inter,plddt_atom_mean,151,4,0.1250107834211935
+FabZ homodimer,M2,10.0,FabZ,all,plddt_ca,151,4,0.24738673246244258
+FabZ homodimer,M2,10.0,FabZ,all,plddt_atom_mean,151,4,0.12858128894956572
+FabZ homodimer,M2,10.0,FabZ,intra,plddt_ca,151,4,0.223388749377831
+FabZ homodimer,M2,10.0,FabZ,intra,plddt_atom_mean,151,4,0.042852174428191975
+FabZ homodimer,M2,10.0,FabZ,inter,plddt_ca,151,4,-0.0014256853260336958
+FabZ homodimer,M2,10.0,FabZ,inter,plddt_atom_mean,151,4,0.04146980577349456
+FabZ homodimer,M2,20.0,FabZ,all,plddt_ca,151,4,-0.1694305882544327
+FabZ homodimer,M2,20.0,FabZ,all,plddt_atom_mean,151,4,-0.11793453115650868
+FabZ homodimer,M2,20.0,FabZ,intra,plddt_ca,151,4,0.18719611038234646
+FabZ homodimer,M2,20.0,FabZ,intra,plddt_atom_mean,151,4,0.14751042814181073
+FabZ homodimer,M2,20.0,FabZ,inter,plddt_ca,151,4,-0.16220618389698355
+FabZ homodimer,M2,20.0,FabZ,inter,plddt_atom_mean,151,4,-0.07883997077759097
+FabZ homodimer,M2,50.0,FabZ,all,plddt_ca,151,4,-0.16988281944445527
+FabZ homodimer,M2,50.0,FabZ,all,plddt_atom_mean,151,4,-0.1338973603279066
+FabZ homodimer,M2,50.0,FabZ,intra,plddt_ca,151,4,-0.022159628750128408
+FabZ homodimer,M2,50.0,FabZ,intra,plddt_atom_mean,151,4,0.01457952563139173
+FabZ homodimer,M2,50.0,FabZ,inter,plddt_ca,151,4,0.23128353889028327
+FabZ homodimer,M2,50.0,FabZ,inter,plddt_atom_mean,151,4,0.1795062912199227
