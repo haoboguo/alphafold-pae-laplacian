@@ -1,0 +1,10 @@
+# Core dependencies for the main manuscript workflow (00, 01, 03–11).
+# Unpinned installation manifest based on source imports; main has not been tested in a fresh environment.
+numpy
+scipy
+pandas
+matplotlib
+biopython
+jupyterlab
+ipykernel
+ipython
