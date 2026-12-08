@@ -3,3 +3,11 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 results/acp_fabz_entropy_plddt_controls/residue_descriptors.csv
+
+# Regenerable visualization frames and their trajectory loaders (keep static B-factor PDBs)
+/results/v2_snapshots/**/*_v2_frame_*.pdb
+/results/*_network_laplacian/*_morph_[0-9]*.pdb
+/results/*_network_laplacian/*_morph_load.tcl
+/results/acp_fabz_hexamer_rin_workflow/*_morph_[0-9]*.pdb
+/results/acp_fabz_hexamer_rin_workflow/*_morph_load.tcl
+/results/acp_fabz_hexamer_rin_workflow/*_VMD_commands.tcl
