@@ -1,8 +1,8 @@
 # Combined manuscript workflow
 
 The manuscript notebooks now use a shared, non-destructive analysis layer.
-Exploratory notebooks remain in the repository until their manuscript
-counterparts have been validated.
+The manuscript notebooks are the preferred entry points. Original exploratory
+versions and their outputs are retained where they support provenance or analyses not reproduced here.
 
 ## Recommended run order
 
@@ -66,3 +66,12 @@ Shared file parsing and PAE/Laplacian construction belong in `src/`.
 Manuscript notebooks should contain only analysis-specific calculations,
 figures, tables, and interpretation. This keeps the notebooks readable while
 preserving the original exploratory work in Git history.
+
+## Additional manuscript notebooks
+
+- `06_asymmetric_2to1_3to1.ipynb`: asymmetric assemblies and H2 anchoring.
+- `08_entropy_plddt_6x6.ipynb` and `09_entropy_plddt_controls.ipynb`: confidence/entropy analysis.
+- `10_acp_occupancy_scaffold_controls.ipynb`: occupancy and scaffold controls.
+- `11_fig7_spectral_participation.ipynb`: V2–V7 participation, PDB export, residue/chain CSV and Figure 7 chain plot. Outputs are retained under `results/fig7_spectral_participation/`.
+
+See [cleanup notes](../docs/REPOSITORY_CLEANUP.md) for the legacy trajectory regeneration map and the rationale for keeping the original archive filenames.
