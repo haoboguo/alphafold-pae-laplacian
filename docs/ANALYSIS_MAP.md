@@ -1,10 +1,10 @@
 # ACP–FabZ manuscript analysis map
 
-This branch reorganizes the repository around the first ACP–FabZ manuscript while preserving the exploratory history on `main`.
+This map describes the ACP–FabZ manuscript workflow on `main`, preserving the exploratory history and separate manuscript-refactor branch.
 
 ## Scope
 
-This branch is limited to analyses already present in this repository. It does not fetch new structures, sequences, AlphaFold predictions, or external datasets.
+The documented workflow is limited to analyses and inputs already present in this repository. It does not fetch new structures, sequences, AlphaFold predictions, or external datasets.
 
 ## Scientific storyline
 
@@ -41,22 +41,20 @@ This branch is limited to analyses already present in this repository. It does n
    - 3 ACP : 1 FabZ
    - Purpose: distinguish conserved H2 recognition geometry from variable occupancy/attachment.
 
-7. **Manuscript summary figures**
-   - Final figures should read standardized CSV/NPZ outputs when possible instead of recomputing the complete analysis.
+7. **Coupling entropy and pLDDT**
+   - Row-normalized Gaussian weights define Shannon coupling entropy, with kernel-width sensitivity and comparisons to local pLDDT.
+   - Compare alternative descriptors and within-/between-chain coupling; descriptive correlations do not establish causal or thermodynamic equivalence.
 
-## Notebook consolidation target
+8. **ACP occupancy and FabZ scaffold controls**
+   - Compare 1:2, 3:6 and 0:6 systems with selected equal-stoichiometry and homodimer controls; treat low-mode counts as a test, not a preset outcome.
 
-The cleaned workflow should converge toward:
+9. **Manuscript structural mapping and figures**
+   - Map the diagonal of the V2–V7 orthogonal subspace projector to residues; it is invariant to rotations of that basis.
+   - Final figures should read standardized outputs when possible rather than recompute unrelated analyses.
 
-- `01_stoichiometry_1to6.ipynb`
-- `02_homodimer_controls.ipynb`
-- `03_four_operator_6x6_allmodels.ipynb`
-- `04_chain_subspace_analysis.ipynb`
-- `05_h2_interface_analysis.ipynb`
-- `06_asymmetric_2to1_3to1.ipynb`
-- `07_summary_figures.ipynb`
+## Current notebook organization
 
-Existing exploratory notebooks remain part of the history and should be archived rather than silently discarded.
+See [manuscript README](../manuscript/README.md) and [workflow](../manuscript/WORKFLOW.md) for the current eleven-notebook sequence (00, 01, 03–11). The six-notebook validation belongs to an earlier separate branch revision. Preserve historical analyses for provenance.
 
 ## Interpretation guardrails
 
@@ -67,6 +65,8 @@ Existing exploratory notebooks remain part of the history and should be archived
 - Cross-model recurrence is not temporal persistence.
 - M0/M3 raw-PAE modes and M1/M2 coupling modes do not have identical spectral semantics.
 - PAE coevolutionary origin is a hypothesis, not an established identity.
+- Coupling entropy is an information-theoretic descriptor of effective weights, not conformational or thermodynamic entropy.
+- Residues, chain copies and AF3 predictions are not independent replicates; nominal correlation p-values are descriptive.
 
 ## Refactor principle
 
