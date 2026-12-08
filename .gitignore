@@ -3,3 +3,6 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 results/acp_fabz_entropy_plddt_controls/residue_descriptors.csv
+
+# Local Python environments
+.venv/
