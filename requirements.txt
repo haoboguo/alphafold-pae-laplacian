@@ -1,0 +1,9 @@
+# Core manuscript notebook dependencies; versions were not captured in the December 2026 run.
+# This is an unpinned installation manifest, not a tested environment lockfile.
+numpy
+scipy
+pandas
+matplotlib
+biopython
+jupyterlab
+ipykernel
