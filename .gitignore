@@ -2,3 +2,7 @@
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+
+# Local environments and oversized intermediate descriptor table
+.venv/
+results/acp_fabz_entropy_plddt_controls/residue_descriptors.csv
