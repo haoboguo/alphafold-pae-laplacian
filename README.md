@@ -25,3 +25,7 @@ The refactor also compares symmetric/asymmetric and raw/Gaussian representations
 ## Scope
 
 The manuscript refactor uses analyses and data already present in this repository. It does not fetch new structures or sequences.
+
+## Legacy filenames
+
+Some legacy data filenames contain `febz` instead of `fabz` (FabZ). These filenames are retained for backward compatibility with existing notebooks and data-loading paths.
