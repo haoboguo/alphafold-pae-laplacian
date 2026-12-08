@@ -73,6 +73,14 @@ Some legacy data filenames contain `febz` instead of `fabz` (FabZ). These filena
 
 ## Data provenance, licensing and citation
 
-See [data provenance and release checklist](docs/DATA_PROVENANCE.md) for source attribution and applicable third-party terms. AFDB and AF3 predictions are subject to their respective upstream conditions; a future code license will not override those conditions. This repository is an independent research project and is not affiliated with or endorsed by the AlphaFold developers.
+### License and scope
+
+Copyright (c) 2026 Hao-Bo Guo.
+
+- **Original software:** the author-owned Python analysis code in `src/`, original code cells in Jupyter notebooks (including exploratory and archived notebooks), and associated author-owned software documentation are licensed under the [MIT License](LICENSE), unless explicitly indicated otherwise. The MIT License permits reuse, modification, redistribution and commercial use of that software, subject to retention of the copyright and permission notices.
+- **Third-party data and materials:** AlphaFold Protein Structure Database (AFDB) inputs, AlphaFold 3 predictions, third-party code and other third-party materials are not relicensed under MIT. They remain subject to their respective upstream licenses, terms of use and attribution requirements.
+- **Analysis outputs and manuscript materials:** data files, numerical results, figures, notebook outputs, predicted or modified structures and manuscript materials are outside the blanket MIT grant. Applicable upstream conditions continue to govern third-party data and derivatives; no additional permission to reuse these materials is granted by the software license.
+
+See [data provenance and release checklist](docs/DATA_PROVENANCE.md) for source attribution and applicable third-party terms. The MIT License does not override any applicable third-party conditions. This repository is an independent research project and is not affiliated with or endorsed by the AlphaFold developers.
 
 The manuscript is in preparation. For background on AlphaFold 3, cite Abramson et al., *Nature* (2024), [doi:10.1038/s41586-024-07487-w](https://doi.org/10.1038/s41586-024-07487-w), as well as the applicable AFDB source and prediction notices. A formal citation for this project will be added when the manuscript or archived release is available.
