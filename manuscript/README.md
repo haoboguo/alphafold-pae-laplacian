@@ -1,18 +1,24 @@
 # ACP–FabZ manuscript workflow
 
-This directory contains the cleaned analysis path for the first ACP–FabZ manuscript.
+This directory contains six execution-tested analysis notebooks for the ACP–FabZ manuscript.
 
-1. `01_stoichiometry_1to6.ipynb` — stoichiometric spectral staircase
-2. `02_homodimer_controls.ipynb` — combined ACP/FabZ homodimer controls across all five AF3 models
-3. `03_four_operator_6x6_allmodels.ipynb` — M0–M3 comparison for the 6:6 system
-4. `04_chain_subspace_analysis.ipynb` — chain/residue participation and low-subspace organization
-5. `05_h2_interface_analysis.ipynb` — H2 structural-interface support
-6. `06_asymmetric_2to1_3to1.ipynb` — asymmetric occupancy/attachment controls
-7. `07_summary_figures.ipynb` — reserved for manuscript-only figure assembly
+| Notebook | Role | Output directory under repository root |
+| --- | --- | --- |
+| `01_stoichiometry_1to6.ipynb` | Stoichiometric spectral staircase from existing CSVs | `results/acp_fabz_oligomer_spectral_summary/` |
+| `02_homodimer_controls.ipynb` | Combined ACP/FabZ homodimer controls across five AF3 models | `results/manuscript_controls/` |
+| `03_four_operator_6x6_allmodels.ipynb` | M0–M3 comparison across five 6:6 models | `results/acp_fabz_6x6_four_operators_all5/` |
+| `04_chain_subspace_analysis.ipynb` | Chain/residue participation and low-subspace organization | `results/acp_fabz_oligomer_profiles_summary/` |
+| `05_h2_interface_analysis.ipynb` | H2 structural-interface support | `results/acp_fabz_h2_anchor_analysis/` |
+| `06_asymmetric_2to1_3to1.ipynb` | Asymmetric occupancy/attachment controls | `results/acp2_3_fabz1_h2_anchor_analysis/` |
 
-Shared code belongs in `src/`; manuscript notebooks should avoid re-defining common PAE operators, AF3 ZIP parsing, spectral decomposition, or snapshot helpers.
+Notebook 07 is reserved for future manuscript figure assembly and is not yet present.
 
-Existing exploratory notebooks are retained under `archive/` or on `main` for provenance.
+## Running the notebooks
 
-The organized V2 control snapshots are under:
-`results/manuscript_controls/v2_snapshots/`.
+Install the core dependencies from [requirements.txt](../requirements.txt), select the corresponding Python kernel and restart the kernel before Run All. Open Jupyter from the repository root. The repaired notebooks resolve paths against the repository root even if started from this directory. A useful initial smoke test is notebook 02, followed by 01 and then 03–06. Notebook 03 performs the full 6:6 four-operator comparison and can be more computationally expensive.
+
+Shared code belongs in `src/`. Notebooks 02, 04, 05 and 06 reuse shared helpers; 03 retains its authoritative executed implementation. Existing exploratory notebooks are retained for provenance.
+
+The organized V2 control pseudo-morph snapshots are in `results/manuscript_controls/v2_snapshots/`. They are visualizations of graph modes, not physical trajectories.
+
+See [the analysis map](../docs/ANALYSIS_MAP.md) and [reproducibility record](../docs/REPRODUCIBILITY.md) for validation scope and numerical results. See [data provenance](../docs/DATA_PROVENANCE.md) before redistributing inputs or derived products.
