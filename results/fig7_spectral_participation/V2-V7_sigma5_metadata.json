@@ -1,0 +1,38 @@
+{
+  "source_zip": "fold_e_coli_acp_febz_hexamer.zip",
+  "sigma_A": 5.0,
+  "modes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "operator": "symmetric normalized Laplacian of symmetrized PAE Gaussian affinity; zero diagonal",
+  "normalization": "beta = 100 * S_raw / global_S_max",
+  "global_S_max": 0.014510899912730652,
+  "H2_range_inclusive": [
+    37,
+    52
+  ],
+  "models": [
+    {
+      "model": 0,
+      "ranking_score": 0.64,
+      "eigenvalues": [
+        1.8847607268333399e-16,
+        0.0029028438762063844,
+        0.0030569779564291206,
+        0.0037207273029923518,
+        0.0038316381525603143,
+        0.0039059728269850227,
+        0.004220493123846453,
+        0.11277596871122515
+      ],
+      "boundary_gap": 0.1085554755873787,
+      "pdb": "Acp6_FabZ6_model_0_V2-V7_sigma5_participation.pdb",
+      "residue_csv": "Acp6_FabZ6_model_0_V2-V7_sigma5_residue_scores.csv"
+    }
+  ]
+}
