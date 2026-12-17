@@ -1,0 +1,19 @@
+{
+  "model": 4,
+  "sigma_A": 5.0,
+  "source_zip": "fold_e_coli_acp_febz_hexamer.zip",
+  "edge_diagnostic_threshold": 0.5,
+  "projection_retention": 0.999997477063537,
+  "six_mode_projector_overlap": 0.9999974651346503,
+  "principal_cosines": [
+    0.9999994278645981,
+    0.9999993501592661,
+    0.9999987367692772,
+    0.999998543640317,
+    0.9999984728392263,
+    0.9999978641255863
+  ],
+  "fine_boundary_gap": 0.09665967773880889,
+  "galerkin_boundary_gap": 0.652895618425231,
+  "mean_graph_boundary_gap": 0.00013493391689034517
+}
