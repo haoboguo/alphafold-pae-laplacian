@@ -1,0 +1,90 @@
+{
+  "sigma_A": 5.0,
+  "display_weight_min": 0.5,
+  "display_max_symmetric_pae_A": 5.8870501125773735,
+  "raw_pae_scale_A": [
+    0,
+    31.4
+  ],
+  "weight_scale": [
+    0,
+    1
+  ],
+  "view_elevation_azimuth": {
+    "1": [
+      20,
+      -60
+    ],
+    "6": [
+      20,
+      -60
+    ]
+  },
+  "coordinate_frame": "AF3 model Cartesian coordinates; orthographic, separately framed",
+  "operator": "M1: exp(-((PAE+PAE.T)/2)^2/(2*sigma^2)); zero diagonal",
+  "display_rule": "All undirected edges W >= threshold; display only",
+  "systems": [
+    {
+      "stoichiometry": "1:1",
+      "archive": "fold_e_coli_acp_febz.zip",
+      "job": "fold_e_coli_acp_febz",
+      "model_id": 0,
+      "ranking_score": 0.34,
+      "n_nodes": 229,
+      "displayed_edges": 8419,
+      "displayed_interchain_edges": 0,
+      "displayed_intrachain_edges": 8419,
+      "possible_undirected_edges": 26106,
+      "pae_max_A": 31.0,
+      "chain_order": [
+        "A",
+        "B"
+      ],
+      "chain_lengths": {
+        "A": 78,
+        "B": 151
+      }
+    },
+    {
+      "stoichiometry": "6:6",
+      "archive": "fold_e_coli_acp_febz_hexamer.zip",
+      "job": "fold_e_coli_acp_febz_hexamer",
+      "model_id": 0,
+      "ranking_score": 0.64,
+      "n_nodes": 1374,
+      "displayed_edges": 97455,
+      "displayed_interchain_edges": 51115,
+      "displayed_intrachain_edges": 46340,
+      "possible_undirected_edges": 943251,
+      "pae_max_A": 31.4,
+      "chain_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L"
+      ],
+      "chain_lengths": {
+        "A": 78,
+        "B": 78,
+        "C": 78,
+        "D": 78,
+        "E": 78,
+        "F": 78,
+        "G": 151,
+        "H": 151,
+        "I": 151,
+        "J": 151,
+        "K": 151,
+        "L": 151
+      }
+    }
+  ]
+}
