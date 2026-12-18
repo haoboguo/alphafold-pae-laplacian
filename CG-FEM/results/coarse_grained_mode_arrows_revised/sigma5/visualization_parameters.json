@@ -1,0 +1,9 @@
+{
+  "spatial_arrow_scale_A": 20.0,
+  "node_area_per_residue": 4.0,
+  "ring_inner_radius": 1.0,
+  "ring_outer_radius": 2.1,
+  "ring_arrow_scale": 0.85,
+  "min_spatial_axis_A": 1.0,
+  "radial_sign_convention": "positive outward, negative inward"
+}
